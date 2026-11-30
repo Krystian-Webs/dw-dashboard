@@ -1,30 +1,25 @@
 {
-  "updated": "2026-11-29 13:40",
+  "updated": "2026-11-30 15:58",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 204.0,
-      "newUsers": 199.0,
-      "sessions": 231.0,
-      "screenPageViews": 1375.0,
-      "engagementRate": 0.9697,
-      "averageSessionDuration": 62.0674
+      "activeUsers": 216.0,
+      "newUsers": 211.0,
+      "sessions": 242.0,
+      "screenPageViews": 1429.0,
+      "engagementRate": 0.9752,
+      "averageSessionDuration": 59.3224
     },
     "poprzednie": {
-      "activeUsers": 96.0,
-      "newUsers": 94.0,
-      "sessions": 107.0,
-      "screenPageViews": 880.0,
-      "engagementRate": 0.9252,
-      "averageSessionDuration": 120.6596
+      "activeUsers": 99.0,
+      "newUsers": 97.0,
+      "sessions": 111.0,
+      "screenPageViews": 900.0,
+      "engagementRate": 0.9189,
+      "averageSessionDuration": 116.7983
     }
   },
   "trend": [
-    {
-      "date": "20260831",
-      "users": 1.0,
-      "sessions": 1.0
-    },
     {
       "date": "20260901",
       "users": 1.0,
@@ -414,13 +409,18 @@
       "date": "20261128",
       "users": 6.0,
       "sessions": 6.0
+    },
+    {
+      "date": "20261129",
+      "users": 15.0,
+      "sessions": 15.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 189.0,
-      "activeUsers": 171.0
+      "sessions": 202.0,
+      "activeUsers": 184.0
     },
     {
       "sessionDefaultChannelGroup": "Paid Search",
@@ -434,8 +434,8 @@
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
-      "sessions": 8.0,
-      "activeUsers": 8.0
+      "sessions": 7.0,
+      "activeUsers": 7.0
     },
     {
       "sessionDefaultChannelGroup": "Referral",
@@ -444,8 +444,8 @@
     },
     {
       "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 3.0,
-      "activeUsers": 3.0
+      "sessions": 2.0,
+      "activeUsers": 2.0
     },
     {
       "sessionDefaultChannelGroup": "Cross-network",
@@ -457,26 +457,26 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 609.0,
-      "activeUsers": 87.0
+      "screenPageViews": 624.0,
+      "activeUsers": 91.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 135.0,
-      "activeUsers": 26.0
+      "screenPageViews": 140.0,
+      "activeUsers": 27.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 80.0,
-      "activeUsers": 15.0
+      "screenPageViews": 85.0,
+      "activeUsers": 16.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
       "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 65.0,
-      "activeUsers": 10.0
+      "screenPageViews": 70.0,
+      "activeUsers": 11.0
     },
     {
       "pagePath": "/oferta/",
@@ -487,8 +487,8 @@
     {
       "pagePath": "/o-mnie-strony-internetowe-klodzko/",
       "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
-      "screenPageViews": 50.0,
-      "activeUsers": 10.0
+      "screenPageViews": 55.0,
+      "activeUsers": 11.0
     },
     {
       "pagePath": "/aplikacje-dedykowane/",
@@ -503,16 +503,28 @@
       "activeUsers": 5.0
     },
     {
+      "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
+      "pageTitle": "Page Not Found - DirectWebs",
+      "screenPageViews": 20.0,
+      "activeUsers": 4.0
+    },
+    {
       "pagePath": "/pozycjonowanie-w-ai-7-krokow-do-klientow-z-chatgpt/",
       "pageTitle": "Pozycjonowanie w AI: 7 kroków do klientów z ChatGPT",
       "screenPageViews": 20.0,
       "activeUsers": 4.0
     },
     {
-      "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
-      "pageTitle": "Page Not Found - DirectWebs",
-      "screenPageViews": 15.0,
-      "activeUsers": 3.0
+      "pagePath": "/strony-internetowe-polanica-zdroj/",
+      "pageTitle": "Strony internetowe Polanica-Zdrój od 1500 zł | DirectWebs",
+      "screenPageViews": 20.0,
+      "activeUsers": 4.0
+    },
+    {
+      "pagePath": "/blog-wordpress-projekty-graficzne-seo/",
+      "pageTitle": "Blog o stronach WWW, SEO i marketingu 2026 | DirectWebs",
+      "screenPageViews": 16.0,
+      "activeUsers": 4.0
     },
     {
       "pagePath": "/optymalizacja-strony-wordpress-10-krokow/",
@@ -521,8 +533,8 @@
       "activeUsers": 3.0
     },
     {
-      "pagePath": "/strony-internetowe-polanica-zdroj/",
-      "pageTitle": "Strony internetowe Polanica-Zdrój od 1500 zł | DirectWebs",
+      "pagePath": "/strony-internetowe-dzierzoniow/",
+      "pageTitle": "Strony internetowe Dzierżoniów od 1500 zł | DirectWebs",
       "screenPageViews": 15.0,
       "activeUsers": 3.0
     },
@@ -531,18 +543,6 @@
       "pageTitle": "Page Not Found - DirectWebs",
       "screenPageViews": 15.0,
       "activeUsers": 3.0
-    },
-    {
-      "pagePath": "/blog-wordpress-projekty-graficzne-seo/",
-      "pageTitle": "Blog o stronach WWW, SEO i marketingu 2026 | DirectWebs",
-      "screenPageViews": 12.0,
-      "activeUsers": 3.0
-    },
-    {
-      "pagePath": "/blog-wordpress-jak-zaczac/",
-      "pageTitle": "Blog WordPress jak zacząć: poradnik krok po kroku",
-      "screenPageViews": 10.0,
-      "activeUsers": 1.0
     }
   ],
   "cities": [
@@ -552,11 +552,11 @@
     },
     {
       "city": "Singapore",
-      "activeUsers": 23.0
+      "activeUsers": 31.0
     },
     {
       "city": "Urumqi",
-      "activeUsers": 11.0
+      "activeUsers": 10.0
     },
     {
       "city": "Wroclaw",
