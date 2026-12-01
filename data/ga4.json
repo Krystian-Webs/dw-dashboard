@@ -1,30 +1,25 @@
 {
-  "updated": "2026-11-30 15:58",
+  "updated": "2026-12-01 22:58",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 216.0,
-      "newUsers": 211.0,
-      "sessions": 242.0,
-      "screenPageViews": 1429.0,
-      "engagementRate": 0.9752,
-      "averageSessionDuration": 59.3224
+      "activeUsers": 221.0,
+      "newUsers": 216.0,
+      "sessions": 249.0,
+      "screenPageViews": 1474.0,
+      "engagementRate": 0.9759,
+      "averageSessionDuration": 60.7738
     },
     "poprzednie": {
-      "activeUsers": 99.0,
-      "newUsers": 97.0,
-      "sessions": 111.0,
-      "screenPageViews": 900.0,
-      "engagementRate": 0.9189,
-      "averageSessionDuration": 116.7983
+      "activeUsers": 104.0,
+      "newUsers": 102.0,
+      "sessions": 117.0,
+      "screenPageViews": 943.0,
+      "engagementRate": 0.9316,
+      "averageSessionDuration": 111.2824
     }
   },
   "trend": [
-    {
-      "date": "20260901",
-      "users": 1.0,
-      "sessions": 1.0
-    },
     {
       "date": "20260902",
       "users": 2.0,
@@ -414,13 +409,23 @@
       "date": "20261129",
       "users": 15.0,
       "sessions": 15.0
+    },
+    {
+      "date": "20261130",
+      "users": 13.0,
+      "sessions": 15.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 202.0,
-      "activeUsers": 184.0
+      "sessions": 205.0,
+      "activeUsers": 188.0
+    },
+    {
+      "sessionDefaultChannelGroup": "Organic Search",
+      "sessions": 13.0,
+      "activeUsers": 8.0
     },
     {
       "sessionDefaultChannelGroup": "Paid Search",
@@ -428,19 +433,14 @@
       "activeUsers": 12.0
     },
     {
-      "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 11.0,
-      "activeUsers": 7.0
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 8.0,
+      "activeUsers": 4.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
       "sessions": 7.0,
       "activeUsers": 7.0
-    },
-    {
-      "sessionDefaultChannelGroup": "Referral",
-      "sessions": 6.0,
-      "activeUsers": 4.0
     },
     {
       "sessionDefaultChannelGroup": "Unassigned",
@@ -457,20 +457,20 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 624.0,
-      "activeUsers": 91.0
+      "screenPageViews": 659.0,
+      "activeUsers": 94.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 140.0,
-      "activeUsers": 27.0
+      "screenPageViews": 135.0,
+      "activeUsers": 26.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 85.0,
-      "activeUsers": 16.0
+      "screenPageViews": 95.0,
+      "activeUsers": 17.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
@@ -499,8 +499,8 @@
     {
       "pagePath": "/pozycjonowanie-seo/",
       "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
-      "screenPageViews": 25.0,
-      "activeUsers": 5.0
+      "screenPageViews": 30.0,
+      "activeUsers": 6.0
     },
     {
       "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
@@ -539,10 +539,10 @@
       "activeUsers": 3.0
     },
     {
-      "pagePath": "/wspolpraca-wordpress-strony-www",
-      "pageTitle": "Page Not Found - DirectWebs",
-      "screenPageViews": 15.0,
-      "activeUsers": 3.0
+      "pagePath": "/blog-wordpress-jak-zaczac/",
+      "pageTitle": "Blog WordPress jak zacząć: poradnik krok po kroku",
+      "screenPageViews": 10.0,
+      "activeUsers": 1.0
     }
   ],
   "cities": [
@@ -555,7 +555,7 @@
       "activeUsers": 31.0
     },
     {
-      "city": "Urumqi",
+      "city": "Warsaw",
       "activeUsers": 10.0
     },
     {
@@ -563,8 +563,12 @@
       "activeUsers": 9.0
     },
     {
-      "city": "Warsaw",
-      "activeUsers": 8.0
+      "city": "Urumqi",
+      "activeUsers": 6.0
+    },
+    {
+      "city": "Beijing",
+      "activeUsers": 5.0
     },
     {
       "city": "New York",
@@ -576,10 +580,6 @@
     },
     {
       "city": "Kabul",
-      "activeUsers": 4.0
-    },
-    {
-      "city": "Tirana",
       "activeUsers": 4.0
     }
   ]
