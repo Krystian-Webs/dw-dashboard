@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-03 04:07",
+  "updated": "2026-12-04 05:27",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 222.0,
-      "newUsers": 216.0,
-      "sessions": 249.0,
-      "screenPageViews": 1335.0,
-      "engagementRate": 0.9357,
-      "averageSessionDuration": 62.658
+      "activeUsers": 225.0,
+      "newUsers": 219.0,
+      "sessions": 252.0,
+      "screenPageViews": 1322.0,
+      "engagementRate": 0.9167,
+      "averageSessionDuration": 62.6415
     },
     "poprzednie": {
-      "activeUsers": 126.0,
-      "newUsers": 124.0,
-      "sessions": 139.0,
-      "screenPageViews": 1134.0,
-      "engagementRate": 0.9496,
-      "averageSessionDuration": 99.1931
+      "activeUsers": 129.0,
+      "newUsers": 127.0,
+      "sessions": 142.0,
+      "screenPageViews": 1153.0,
+      "engagementRate": 0.9577,
+      "averageSessionDuration": 97.2167
     }
   },
   "trend": [
-    {
-      "date": "20260904",
-      "users": 3.0,
-      "sessions": 3.0
-    },
     {
       "date": "20260906",
       "users": 1.0,
@@ -414,13 +409,18 @@
       "date": "20261202",
       "users": 13.0,
       "sessions": 14.0
+    },
+    {
+      "date": "20261203",
+      "users": 7.0,
+      "sessions": 7.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 213.0,
-      "activeUsers": 195.0
+      "sessions": 215.0,
+      "activeUsers": 197.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -434,8 +434,8 @@
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
-      "sessions": 6.0,
-      "activeUsers": 6.0
+      "sessions": 7.0,
+      "activeUsers": 7.0
     },
     {
       "sessionDefaultChannelGroup": "Referral",
@@ -457,8 +457,8 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 595.0,
-      "activeUsers": 100.0
+      "screenPageViews": 596.0,
+      "activeUsers": 105.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
@@ -547,12 +547,12 @@
   ],
   "cities": [
     {
-      "city": "Kashgar Prefecture",
-      "activeUsers": 36.0
-    },
-    {
       "city": "Singapore",
       "activeUsers": 34.0
+    },
+    {
+      "city": "Kashgar Prefecture",
+      "activeUsers": 32.0
     },
     {
       "city": "Wroclaw",
@@ -577,6 +577,10 @@
     {
       "city": "Kabul",
       "activeUsers": 4.0
+    },
+    {
+      "city": "Ashburn",
+      "activeUsers": 2.0
     }
   ]
 }
