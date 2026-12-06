@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-05 13:38",
+  "updated": "2026-12-06 13:50",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 234.0,
-      "newUsers": 228.0,
-      "sessions": 261.0,
-      "screenPageViews": 1328.0,
-      "engagementRate": 0.8927,
-      "averageSessionDuration": 66.6248
+      "activeUsers": 238.0,
+      "newUsers": 232.0,
+      "sessions": 263.0,
+      "screenPageViews": 1290.0,
+      "engagementRate": 0.8783,
+      "averageSessionDuration": 62.2837
     },
     "poprzednie": {
       "activeUsers": 129.0,
-      "newUsers": 128.0,
-      "sessions": 141.0,
-      "screenPageViews": 1133.0,
-      "engagementRate": 0.9574,
-      "averageSessionDuration": 94.8951
+      "newUsers": 127.0,
+      "sessions": 142.0,
+      "screenPageViews": 1143.0,
+      "engagementRate": 0.9577,
+      "averageSessionDuration": 100.9104
     }
   },
   "trend": [
-    {
-      "date": "20260906",
-      "users": 1.0,
-      "sessions": 1.0
-    },
     {
       "date": "20260907",
       "users": 2.0,
@@ -419,17 +414,22 @@
       "date": "20261204",
       "users": 10.0,
       "sessions": 10.0
+    },
+    {
+      "date": "20261205",
+      "users": 7.0,
+      "sessions": 7.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 223.0,
-      "activeUsers": 205.0
+      "sessions": 227.0,
+      "activeUsers": 209.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 13.0,
+      "sessions": 11.0,
       "activeUsers": 8.0
     },
     {
@@ -444,13 +444,18 @@
     },
     {
       "sessionDefaultChannelGroup": "Referral",
-      "sessions": 6.0,
-      "activeUsers": 4.0
+      "sessions": 5.0,
+      "activeUsers": 3.0
     },
     {
       "sessionDefaultChannelGroup": "Unassigned",
       "sessions": 3.0,
       "activeUsers": 3.0
+    },
+    {
+      "sessionDefaultChannelGroup": "AI Assistant",
+      "sessions": 1.0,
+      "activeUsers": 1.0
     },
     {
       "sessionDefaultChannelGroup": "Cross-network",
@@ -462,20 +467,20 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 606.0,
-      "activeUsers": 114.0
-    },
-    {
-      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
-      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 101.0,
-      "activeUsers": 20.0
+      "screenPageViews": 595.0,
+      "activeUsers": 117.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
       "screenPageViews": 100.0,
       "activeUsers": 18.0
+    },
+    {
+      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
+      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
+      "screenPageViews": 96.0,
+      "activeUsers": 19.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
@@ -486,14 +491,8 @@
     {
       "pagePath": "/oferta/",
       "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
-      "screenPageViews": 51.0,
-      "activeUsers": 6.0
-    },
-    {
-      "pagePath": "/pozycjonowanie-seo/",
-      "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
-      "screenPageViews": 31.0,
-      "activeUsers": 7.0
+      "screenPageViews": 41.0,
+      "activeUsers": 5.0
     },
     {
       "pagePath": "/aplikacje-dedykowane/",
@@ -505,6 +504,12 @@
       "pagePath": "/o-mnie-strony-internetowe-klodzko/",
       "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
       "screenPageViews": 30.0,
+      "activeUsers": 6.0
+    },
+    {
+      "pagePath": "/pozycjonowanie-seo/",
+      "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
+      "screenPageViews": 26.0,
       "activeUsers": 6.0
     },
     {
@@ -534,8 +539,8 @@
     {
       "pagePath": "/strony-internetowe-dzierzoniow/",
       "pageTitle": "Strony internetowe Dzierżoniów od 1500 zł | DirectWebs",
-      "screenPageViews": 15.0,
-      "activeUsers": 3.0
+      "screenPageViews": 16.0,
+      "activeUsers": 4.0
     },
     {
       "pagePath": "/strony-internetowe-nowa-ruda/",
@@ -553,14 +558,14 @@
   "cities": [
     {
       "city": "Singapore",
-      "activeUsers": 36.0
+      "activeUsers": 37.0
     },
     {
       "city": "Kashgar Prefecture",
-      "activeUsers": 31.0
+      "activeUsers": 29.0
     },
     {
-      "city": "Wroclaw",
+      "city": "Warsaw",
       "activeUsers": 9.0
     },
     {
@@ -568,7 +573,7 @@
       "activeUsers": 8.0
     },
     {
-      "city": "Warsaw",
+      "city": "Wroclaw",
       "activeUsers": 8.0
     },
     {
