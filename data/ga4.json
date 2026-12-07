@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-06 13:50",
+  "updated": "2026-12-07 15:59",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 238.0,
-      "newUsers": 232.0,
-      "sessions": 263.0,
-      "screenPageViews": 1290.0,
-      "engagementRate": 0.8783,
-      "averageSessionDuration": 62.2837
+      "activeUsers": 236.0,
+      "newUsers": 230.0,
+      "sessions": 261.0,
+      "screenPageViews": 1264.0,
+      "engagementRate": 0.8659,
+      "averageSessionDuration": 62.7285
     },
     "poprzednie": {
-      "activeUsers": 129.0,
-      "newUsers": 127.0,
-      "sessions": 142.0,
-      "screenPageViews": 1143.0,
-      "engagementRate": 0.9577,
-      "averageSessionDuration": 100.9104
+      "activeUsers": 133.0,
+      "newUsers": 132.0,
+      "sessions": 146.0,
+      "screenPageViews": 1163.0,
+      "engagementRate": 0.9589,
+      "averageSessionDuration": 98.1204
     }
   },
   "trend": [
-    {
-      "date": "20260907",
-      "users": 2.0,
-      "sessions": 2.0
-    },
     {
       "date": "20260908",
       "users": 1.0,
@@ -419,18 +414,23 @@
       "date": "20261205",
       "users": 7.0,
       "sessions": 7.0
+    },
+    {
+      "date": "20261206",
+      "users": 4.0,
+      "sessions": 4.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 227.0,
-      "activeUsers": 209.0
+      "sessions": 224.0,
+      "activeUsers": 206.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 11.0,
-      "activeUsers": 8.0
+      "sessions": 12.0,
+      "activeUsers": 9.0
     },
     {
       "sessionDefaultChannelGroup": "Paid Search",
@@ -467,14 +467,14 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 595.0,
+      "screenPageViews": 587.0,
       "activeUsers": 117.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 100.0,
-      "activeUsers": 18.0
+      "screenPageViews": 101.0,
+      "activeUsers": 19.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
@@ -562,7 +562,7 @@
     },
     {
       "city": "Kashgar Prefecture",
-      "activeUsers": 29.0
+      "activeUsers": 25.0
     },
     {
       "city": "Warsaw",
@@ -590,7 +590,7 @@
     },
     {
       "city": "Poznan",
-      "activeUsers": 3.0
+      "activeUsers": 4.0
     }
   ]
 }
