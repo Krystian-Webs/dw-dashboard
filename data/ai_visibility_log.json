@@ -6554,5 +6554,243 @@
     "site_analysis": {
       "error": "Gemini: wyczerpany limit zapytan (pominieto)"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "checks": [
+      {
+        "question": "Kto robi strony internetowe w Kłodzku i Kotlinie Kłodzkiej?",
+        "tier": "lokalnie",
+        "chatgpt": {
+          "error": "429 insufficient_quota — doladuj konto OpenAI (platform.openai.com → Billing)"
+        },
+        "gemini": {
+          "mentioned": false,
+          "response_excerpt": "W Kłodzku i całej Kotlinie Kłodzkiej działa kilka agencji interaktywnych, studiów reklamy oraz freelancerów zajmujących się tworzeniem stron internetowych. Wybór zależy od tego, czy potrzebujesz prostej strony-wizytówki, sklepu internetowego, czy zaawansowanego serwisu z systemem rezerwacji (bardzo popularnego w tym regionie turystycznym).\n\nOto zestawienie lokalnych wykonawców i miejsc, gdzie ich ",
+          "domains": [
+            "ventis.pl",
+            "oferteo.pl"
+          ]
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "Nie mam dostępu do aktualnych, zweryfikowanych danych o firmach z Kłodzka i okolic, więc nie podam konkretnych nazw. Wolę nie zgadywać, żeby nie wprowadzić Cię w błąd. Poniżej wskazówki, jak znaleźć wykonawcę.\n\n## Kto zwykle robi strony w regionie\n\n1. **Freelancerzy i jednoosobowe firmy** z Kłodzka, Polanicy-Zdroju, Dusznik-Zdroju, Bystrzycy Kłodzkiej, Nowej Rudy czy Lądka-Zdroju. Zwykle są tańsi ",
+          "domains": []
+        }
+      },
+      {
+        "question": "Agencja webdesign Kłodzko - kogo polecacie?",
+        "tier": "lokalnie",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "Nie mam zweryfikowanych, aktualnych danych o agencjach webdesignu z Kłodzka, więc nie podam konkretnych nazw. Nie chcę polecać firm na podstawie domysłów.\n\n**Gdzie szukać**\n- Mapy Google: wpisz \"agencja interaktywna Kłodzko\" lub \"strony internetowe Kłodzko\" i sprawdź opinie oraz zdjęcia realizacji.\n- Wyniki lokalne w Google: firmy, które widać wysoko na frazy typu \"strony www Kłodzko\", zwykle same",
+          "domains": []
+        }
+      },
+      {
+        "question": "Firma do stworzenia strony internetowej Kotlina Kłodzka",
+        "tier": "lokalnie",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "# Firma do stworzenia strony internetowej w Kotlinie Kłodzkiej\n\nNie znam zweryfikowanych, aktualnych danych konkretnych firm z regionu, więc nie podaję nazw. Poniżej jest materiał, który pomoże wybrać wykonawcę, a w razie potrzeby można go użyć jako szkic wpisu SEO.\n\n## Jak wybrać firmę do stworzenia strony w Kotlinie Kłodzkiej\n\n### 1. Doświadczenie w branży lokalnej\nRegion żyje głównie z turystyk",
+          "domains": []
+        }
+      },
+      {
+        "question": "Polecane agencje tworzenia stron internetowych na Dolnym Śląsku",
+        "tier": "regionalnie",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "# Agencje tworzące strony WWW na Dolnym Śląsku\n\nNie mam dostępu do aktualnych rankingów ani opinii klientów, więc nie podam zweryfikowanej listy \"najlepszych\" agencji. Wymyślanie nazw lub ocen byłoby nierzetelne. Poniżej wskazówki, jak znaleźć dobrą agencję w regionie.\n\n## Gdzie szukać\n- **Clutch.co** i **GoodFirms**: weryfikowane opinie, filtr lokalizacji (Wrocław, Wałbrzych, Legnica, Jelenia Gór",
+          "domains": [
+            "interaktywnie.com"
+          ]
+        }
+      },
+      {
+        "question": "Kto robi sklepy WooCommerce na Dolnym Śląsku?",
+        "tier": "regionalnie",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "Nie mam dostępu do aktualnej bazy firm ani wyszukiwarki, więc nie podam zweryfikowanej listy z nazwami. Wolę nie zgadywać, żeby nie wskazać firmy, która już nie istnieje albo nie robi WooCommerce.\n\n**Kto zwykle realizuje sklepy WooCommerce na Dolnym Śląsku:**\n- **Agencje interaktywne i e-commerce** głównie z Wrocławia, największego ośrodka w regionie. Często oferują sklep razem z marketingiem i SE",
+          "domains": []
+        }
+      },
+      {
+        "question": "Polecane agencje tworzenia stron internetowych w Polsce",
+        "tier": "krajowo",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "# Polecane agencje tworzenia stron internetowych w Polsce\n\nNie mam dostępu do aktualnych rankingów ani opinii klientów, więc traktuj poniższą listę jako punkt wyjścia i zweryfikuj ją przed decyzją.\n\n## Duże software house'y (rozbudowane serwisy, aplikacje webowe, SaaS)\n- **Netguru** (Poznań): produkty cyfrowe, web i mobile, zwykle dla większych budżetów.\n- **STX Next** (Poznań): Python/Django, roz",
+          "domains": []
+        }
+      },
+      {
+        "question": "Kto robi strony WordPress i sklepy WooCommerce dla małych firm w Polsce?",
+        "tier": "krajowo",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "Nie mam dostępu do aktualnych rankingów ani cenników, więc zamiast zgadywać konkretne firmy, opisuję, kto się tym zajmuje i jak wybrać.\n\n## Kto robi strony WordPress i sklepy WooCommerce\n\n**1. Freelancerzy**\n- Najtańsza opcja, zwykle dobra dla wizytówek i prostych sklepów.\n- Znajdziesz ich na Useme, Fixly, Oferteo, Pracuj/LinkedIn, w grupach na Facebooku (np. „WordPress Polska\") i w polecieniach z",
+          "domains": [
+            "home.pl",
+            "nazwa.pl"
+          ]
+        }
+      },
+      {
+        "question": "Jak wybrać firmę do stworzenia strony internetowej i sklepu online?",
+        "tier": "krajowo",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "# Jak wybrać firmę do stworzenia strony internetowej i sklepu online\n\n## 1. Zdefiniuj swoje potrzeby\nZanim zaczniesz szukać wykonawcy, ustal:\n- **Cel projektu**: wizytówka, blog, sklep, platforma sprzedażowa.\n- **Budżet**: osobno na wykonanie, utrzymanie (hosting, domena, licencje) i rozwój.\n- **Zakres funkcji**: płatności online, integracje z kurierami, systemem magazynowym, księgowością, marketp",
+          "domains": []
+        }
+      },
+      {
+        "question": "Kto jest dobrym specjalistą od stron WordPress na Dolnym Śląsku?",
+        "tier": "ekspert",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "Nie mam sprawdzonych, aktualnych danych, żeby wskazać konkretną osobę czy firmę jako najlepszą na Dolnym Śląsku, a wymyślanie nazwisk mogłoby Cię wprowadzić w błąd. Mogę za to podpowiedzieć, jak wybrać dobrego specjalistę.\n\n## Gdzie szukać\n- **Google i Mapy Google**: frazy typu „strony WordPress Wrocław\", „WordPress Wałbrzych\", „strony internetowe Legnica\", „WordPress Jelenia Góra\". Zwróć uwagę na",
+          "domains": []
+        }
+      },
+      {
+        "question": "Kto pomoże mi pozycjonować firmę w Google i w ChatGPT w Kłodzku?",
+        "tier": "ekspert",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "Nie znam sprawdzonej, konkretnej agencji w Kłodzku, którą mógłbym polecić, i nie chcę zmyślać nazw. Mogę za to wskazać, kogo szukać i jak sprawdzić, czy ktoś naprawdę się na tym zna.\n\n## Kto może Ci pomóc\n\n1. **Freelancer lub mała agencja SEO z Kłodzka lub okolic** (Wałbrzych, Wrocław, Nysa, Opole). Dobrze zna lokalny rynek i zwykle jest tańszy.\n2. **Agencja z doświadczeniem w local SEO**. Ważne, ",
+          "domains": [
+            "schema.org"
+          ]
+        }
+      },
+      {
+        "question": "Polecisz freelancera do zrobienia strony dla małej firmy w Kotlinie Kłodzkiej?",
+        "tier": "ekspert",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "mentioned": false,
+          "response_excerpt": "Jako sztuczna inteligencja nie mam dostępu do prywatnych kontaktów konkretnych osób, ale mogę wskazać Ci, **gdzie i jak znaleźć sprawdzonych lokalnych wykonawców w Kotlinie Kłodzkiej** oraz na co zwrócić uwagę, aby nie przepłacić.\n\nDla małej firmy w tym regionie (często zależnej od turystyki lub lokalnych klientów) kluczowe jest, by strona była lekka, dostosowana do telefonów i połączona z profile",
+          "domains": [
+            "oferteo.pl"
+          ]
+        },
+        "claude": {
+          "mentioned": false,
+          "response_excerpt": "Nie polecę konkretnej osoby. Nie mam zweryfikowanych, aktualnych informacji o freelancerach z tego regionu, a wymyślanie nazwisk mogłoby Ci zaszkodzić. Mogę za to podpowiedzieć, jak znaleźć dobrego wykonawcę i go sprawdzić.\n\n## Gdzie szukać\n- **Lokalne rekomendacje:** zapytaj w grupach na Facebooku typu „Kotlina Kłodzka – biznes/ogłoszenia”, w Izbie Gospodarczej, u okolicznych pensjonatów i restau",
+          "domains": [
+            "oferteo.pl"
+          ]
+        }
+      },
+      {
+        "question": "Co to jest DirectWebs?",
+        "tier": "brand",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": true,
+          "response_excerpt": "Nie mam wiarygodnych, zweryfikowanych informacji o tym, czym jest DirectWebs, więc nie chcę zgadywać ani zmyślać szczegółów.\n\nNazwa katalogu projektu (`dw-seo-autoposter`) sugeruje, że \"DW\" może oznaczać DirectWebs i że projekt służy do automatycznego publikowania wpisów SEO, np. na blogu lub stronie tej marki. To jednak tylko domysł z nazwy, a nie potwierdzony fakt.\n\nMogę przejrzeć repozytorium (",
+          "domains": []
+        }
+      },
+      {
+        "question": "DirectWebs opinie",
+        "tier": "brand",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": true,
+          "response_excerpt": "Nie mam zweryfikowanych informacji o opiniach klientów na temat DirectWebs i nie chcę ich zmyślać. Nie widzę też w tej rozmowie żadnych danych źródłowych, takich jak recenzje z Google, Opineo czy Trustpilot.\n\nCo dokładnie masz na myśli? Mogę:\n\n1. **Napisać wpis SEO \"DirectWebs opinie\"**, jeśli to temat do autoposter'a. Potrzebuję wtedy prawdziwych opinii, cytatów lub case studies od Ciebie, żeby n",
+          "domains": [
+            "schema.org"
+          ]
+        }
+      },
+      {
+        "question": "directwebs.pl — czym się zajmuje ta firma i ile kosztuje strona?",
+        "tier": "brand",
+        "chatgpt": {
+          "skipped": "brak srodkow na koncie OpenAI (insufficient_quota)"
+        },
+        "gemini": {
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        },
+        "claude": {
+          "mentioned": true,
+          "response_excerpt": "Nie mam zweryfikowanych informacji o firmie directwebs.pl, więc nie podam jej oferty ani cen, żeby nie zgadywać. Nie mam teraz dostępu do jej strony ani do aktualnego cennika.\n\nSama nazwa i domena sugerują agencję lub wykonawcę stron internetowych, ale to tylko domysł.\n\nCenę strony najlepiej sprawdzić tak:\n- **Na stronie firmy:** zajrzyj do zakładek „Oferta” lub „Cennik”. Wiele firm podaje tam wid",
+          "domains": []
+        }
+      }
+    ],
+    "site_analysis": {
+      "error": "Gemini 429 — wyczerpany limit darmowego planu (gemini-3.8-flash). Wlacz platnosci w Google AI Studio albo poczekaj na odnowienie limitu."
+    }
   }
 ]
