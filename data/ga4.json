@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-07 15:59",
+  "updated": "2026-12-08 15:47",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 236.0,
-      "newUsers": 230.0,
-      "sessions": 261.0,
-      "screenPageViews": 1264.0,
-      "engagementRate": 0.8659,
-      "averageSessionDuration": 62.7285
+      "activeUsers": 227.0,
+      "newUsers": 221.0,
+      "sessions": 251.0,
+      "screenPageViews": 1159.0,
+      "engagementRate": 0.8287,
+      "averageSessionDuration": 67.6266
     },
     "poprzednie": {
-      "activeUsers": 133.0,
-      "newUsers": 132.0,
-      "sessions": 146.0,
-      "screenPageViews": 1163.0,
-      "engagementRate": 0.9589,
-      "averageSessionDuration": 98.1204
+      "activeUsers": 152.0,
+      "newUsers": 151.0,
+      "sessions": 166.0,
+      "screenPageViews": 1279.0,
+      "engagementRate": 0.9639,
+      "averageSessionDuration": 88.9751
     }
   },
   "trend": [
-    {
-      "date": "20260908",
-      "users": 1.0,
-      "sessions": 1.0
-    },
     {
       "date": "20260909",
       "users": 3.0,
@@ -419,28 +414,33 @@
       "date": "20261206",
       "users": 4.0,
       "sessions": 4.0
+    },
+    {
+      "date": "20261207",
+      "users": 10.0,
+      "sessions": 10.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 224.0,
-      "activeUsers": 206.0
+      "sessions": 217.0,
+      "activeUsers": 199.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 12.0,
-      "activeUsers": 9.0
-    },
-    {
-      "sessionDefaultChannelGroup": "Paid Search",
-      "sessions": 8.0,
-      "activeUsers": 7.0
+      "sessions": 11.0,
+      "activeUsers": 8.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
       "sessions": 7.0,
       "activeUsers": 7.0
+    },
+    {
+      "sessionDefaultChannelGroup": "Paid Search",
+      "sessions": 7.0,
+      "activeUsers": 6.0
     },
     {
       "sessionDefaultChannelGroup": "Referral",
@@ -456,43 +456,38 @@
       "sessionDefaultChannelGroup": "AI Assistant",
       "sessions": 1.0,
       "activeUsers": 1.0
-    },
-    {
-      "sessionDefaultChannelGroup": "Cross-network",
-      "sessions": 1.0,
-      "activeUsers": 1.0
     }
   ],
   "pages": [
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 587.0,
-      "activeUsers": 117.0
+      "screenPageViews": 539.0,
+      "activeUsers": 112.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 101.0,
-      "activeUsers": 19.0
+      "screenPageViews": 91.0,
+      "activeUsers": 17.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 96.0,
-      "activeUsers": 19.0
+      "screenPageViews": 81.0,
+      "activeUsers": 16.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
       "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 72.0,
-      "activeUsers": 13.0
+      "screenPageViews": 67.0,
+      "activeUsers": 12.0
     },
     {
       "pagePath": "/oferta/",
       "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
-      "screenPageViews": 41.0,
-      "activeUsers": 5.0
+      "screenPageViews": 36.0,
+      "activeUsers": 4.0
     },
     {
       "pagePath": "/aplikacje-dedykowane/",
@@ -501,16 +496,16 @@
       "activeUsers": 6.0
     },
     {
-      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
-      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
-      "screenPageViews": 30.0,
-      "activeUsers": 6.0
-    },
-    {
       "pagePath": "/pozycjonowanie-seo/",
       "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
       "screenPageViews": 26.0,
       "activeUsers": 6.0
+    },
+    {
+      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
+      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
+      "screenPageViews": 25.0,
+      "activeUsers": 5.0
     },
     {
       "pagePath": "/strony-internetowe-polanica-zdroj/",
@@ -558,18 +553,18 @@
   "cities": [
     {
       "city": "Singapore",
-      "activeUsers": 37.0
+      "activeUsers": 38.0
     },
     {
       "city": "Kashgar Prefecture",
-      "activeUsers": 25.0
-    },
-    {
-      "city": "Warsaw",
-      "activeUsers": 9.0
+      "activeUsers": 21.0
     },
     {
       "city": "Beijing",
+      "activeUsers": 9.0
+    },
+    {
+      "city": "Warsaw",
       "activeUsers": 8.0
     },
     {
@@ -577,8 +572,8 @@
       "activeUsers": 8.0
     },
     {
-      "city": "New York",
-      "activeUsers": 5.0
+      "city": "Weihai",
+      "activeUsers": 7.0
     },
     {
       "city": "Des Moines",
@@ -589,7 +584,7 @@
       "activeUsers": 4.0
     },
     {
-      "city": "Poznan",
+      "city": "New York",
       "activeUsers": 4.0
     }
   ]
