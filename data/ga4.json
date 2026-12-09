@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-08 15:47",
+  "updated": "2026-12-09 18:15",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 227.0,
-      "newUsers": 221.0,
-      "sessions": 251.0,
-      "screenPageViews": 1159.0,
-      "engagementRate": 0.8287,
-      "averageSessionDuration": 67.6266
+      "activeUsers": 231.0,
+      "newUsers": 225.0,
+      "sessions": 254.0,
+      "screenPageViews": 1138.0,
+      "engagementRate": 0.811,
+      "averageSessionDuration": 66.8756
     },
     "poprzednie": {
-      "activeUsers": 152.0,
-      "newUsers": 151.0,
-      "sessions": 166.0,
-      "screenPageViews": 1279.0,
-      "engagementRate": 0.9639,
-      "averageSessionDuration": 88.9751
+      "activeUsers": 154.0,
+      "newUsers": 153.0,
+      "sessions": 169.0,
+      "screenPageViews": 1299.0,
+      "engagementRate": 0.9645,
+      "averageSessionDuration": 87.4031
     }
   },
   "trend": [
-    {
-      "date": "20260909",
-      "users": 3.0,
-      "sessions": 3.0
-    },
     {
       "date": "20260910",
       "users": 2.0,
@@ -419,13 +414,18 @@
       "date": "20261207",
       "users": 10.0,
       "sessions": 10.0
+    },
+    {
+      "date": "20261208",
+      "users": 8.0,
+      "sessions": 8.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 217.0,
-      "activeUsers": 199.0
+      "sessions": 220.0,
+      "activeUsers": 203.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -439,13 +439,13 @@
     },
     {
       "sessionDefaultChannelGroup": "Paid Search",
-      "sessions": 7.0,
-      "activeUsers": 6.0
+      "sessions": 6.0,
+      "activeUsers": 5.0
     },
     {
       "sessionDefaultChannelGroup": "Referral",
-      "sessions": 5.0,
-      "activeUsers": 3.0
+      "sessions": 6.0,
+      "activeUsers": 4.0
     },
     {
       "sessionDefaultChannelGroup": "Unassigned",
@@ -463,19 +463,19 @@
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
       "screenPageViews": 539.0,
-      "activeUsers": 112.0
+      "activeUsers": 117.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 91.0,
-      "activeUsers": 17.0
+      "screenPageViews": 93.0,
+      "activeUsers": 18.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 81.0,
-      "activeUsers": 16.0
+      "screenPageViews": 76.0,
+      "activeUsers": 15.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
@@ -502,12 +502,6 @@
       "activeUsers": 6.0
     },
     {
-      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
-      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
-      "screenPageViews": 25.0,
-      "activeUsers": 5.0
-    },
-    {
       "pagePath": "/strony-internetowe-polanica-zdroj/",
       "pageTitle": "Strony internetowe Polanica-Zdrój od 1500 zł | DirectWebs",
       "screenPageViews": 21.0,
@@ -516,6 +510,12 @@
     {
       "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
       "pageTitle": "Page Not Found - DirectWebs",
+      "screenPageViews": 20.0,
+      "activeUsers": 4.0
+    },
+    {
+      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
+      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
       "screenPageViews": 20.0,
       "activeUsers": 4.0
     },
@@ -544,10 +544,10 @@
       "activeUsers": 4.0
     },
     {
-      "pagePath": "/blog-wordpress-jak-zaczac/",
-      "pageTitle": "Blog WordPress jak zacząć: poradnik krok po kroku",
-      "screenPageViews": 10.0,
-      "activeUsers": 1.0
+      "pagePath": "/strony-internetowe-wroclaw/",
+      "pageTitle": "Strony internetowe Wrocław od 1500 zł | DirectWebs",
+      "screenPageViews": 8.0,
+      "activeUsers": 3.0
     }
   ],
   "cities": [
@@ -557,10 +557,14 @@
     },
     {
       "city": "Kashgar Prefecture",
-      "activeUsers": 21.0
+      "activeUsers": 19.0
     },
     {
       "city": "Beijing",
+      "activeUsers": 9.0
+    },
+    {
+      "city": "Weihai",
       "activeUsers": 9.0
     },
     {
@@ -570,10 +574,6 @@
     {
       "city": "Wroclaw",
       "activeUsers": 8.0
-    },
-    {
-      "city": "Weihai",
-      "activeUsers": 7.0
     },
     {
       "city": "Des Moines",
