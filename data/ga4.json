@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-09 18:15",
+  "updated": "2026-12-10 20:00",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 231.0,
-      "newUsers": 225.0,
-      "sessions": 254.0,
-      "screenPageViews": 1138.0,
-      "engagementRate": 0.811,
-      "averageSessionDuration": 66.8756
+      "activeUsers": 226.0,
+      "newUsers": 220.0,
+      "sessions": 249.0,
+      "screenPageViews": 1070.0,
+      "engagementRate": 0.7671,
+      "averageSessionDuration": 67.7137
     },
     "poprzednie": {
-      "activeUsers": 154.0,
-      "newUsers": 153.0,
-      "sessions": 169.0,
-      "screenPageViews": 1299.0,
-      "engagementRate": 0.9645,
-      "averageSessionDuration": 87.4031
+      "activeUsers": 164.0,
+      "newUsers": 163.0,
+      "sessions": 179.0,
+      "screenPageViews": 1352.0,
+      "engagementRate": 0.9721,
+      "averageSessionDuration": 83.2662
     }
   },
   "trend": [
-    {
-      "date": "20260910",
-      "users": 2.0,
-      "sessions": 2.0
-    },
     {
       "date": "20260911",
       "users": 2.0,
@@ -419,18 +414,23 @@
       "date": "20261208",
       "users": 8.0,
       "sessions": 8.0
+    },
+    {
+      "date": "20261209",
+      "users": 11.0,
+      "sessions": 11.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 220.0,
-      "activeUsers": 203.0
+      "sessions": 217.0,
+      "activeUsers": 200.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 11.0,
-      "activeUsers": 8.0
+      "sessions": 10.0,
+      "activeUsers": 7.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
@@ -438,13 +438,13 @@
       "activeUsers": 7.0
     },
     {
-      "sessionDefaultChannelGroup": "Paid Search",
-      "sessions": 6.0,
-      "activeUsers": 5.0
-    },
-    {
       "sessionDefaultChannelGroup": "Referral",
       "sessions": 6.0,
+      "activeUsers": 4.0
+    },
+    {
+      "sessionDefaultChannelGroup": "Paid Search",
+      "sessions": 5.0,
       "activeUsers": 4.0
     },
     {
@@ -462,20 +462,20 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 539.0,
+      "screenPageViews": 527.0,
       "activeUsers": 117.0
-    },
-    {
-      "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
-      "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 93.0,
-      "activeUsers": 18.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 76.0,
-      "activeUsers": 15.0
+      "screenPageViews": 71.0,
+      "activeUsers": 14.0
+    },
+    {
+      "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
+      "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
+      "screenPageViews": 68.0,
+      "activeUsers": 13.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
@@ -514,20 +514,14 @@
       "activeUsers": 4.0
     },
     {
-      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
-      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
-      "screenPageViews": 20.0,
-      "activeUsers": 4.0
-    },
-    {
       "pagePath": "/pozycjonowanie-w-ai-7-krokow-do-klientow-z-chatgpt/",
       "pageTitle": "Pozycjonowanie w AI: 7 kroków do klientów z ChatGPT",
       "screenPageViews": 20.0,
       "activeUsers": 4.0
     },
     {
-      "pagePath": "/blog-wordpress-projekty-graficzne-seo/",
-      "pageTitle": "Blog o stronach WWW, SEO i marketingu 2026 | DirectWebs",
+      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
+      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
       "screenPageViews": 16.0,
       "activeUsers": 4.0
     },
@@ -536,6 +530,12 @@
       "pageTitle": "Strony internetowe Dzierżoniów od 1500 zł | DirectWebs",
       "screenPageViews": 16.0,
       "activeUsers": 4.0
+    },
+    {
+      "pagePath": "/blog-wordpress-projekty-graficzne-seo/",
+      "pageTitle": "Blog o stronach WWW, SEO i marketingu 2026 | DirectWebs",
+      "screenPageViews": 12.0,
+      "activeUsers": 3.0
     },
     {
       "pagePath": "/strony-internetowe-nowa-ruda/",
@@ -557,35 +557,35 @@
     },
     {
       "city": "Kashgar Prefecture",
-      "activeUsers": 19.0
+      "activeUsers": 17.0
     },
     {
       "city": "Beijing",
-      "activeUsers": 9.0
+      "activeUsers": 12.0
     },
     {
       "city": "Weihai",
-      "activeUsers": 9.0
-    },
-    {
-      "city": "Warsaw",
-      "activeUsers": 8.0
+      "activeUsers": 12.0
     },
     {
       "city": "Wroclaw",
       "activeUsers": 8.0
     },
     {
-      "city": "Des Moines",
-      "activeUsers": 4.0
+      "city": "Warsaw",
+      "activeUsers": 7.0
     },
     {
-      "city": "Kabul",
+      "city": "Des Moines",
       "activeUsers": 4.0
     },
     {
       "city": "New York",
       "activeUsers": 4.0
+    },
+    {
+      "city": "Pruszkow",
+      "activeUsers": 3.0
     }
   ]
 }
