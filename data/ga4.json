@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-10 20:00",
+  "updated": "2026-12-11 21:14",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 226.0,
-      "newUsers": 220.0,
-      "sessions": 249.0,
-      "screenPageViews": 1070.0,
-      "engagementRate": 0.7671,
-      "averageSessionDuration": 67.7137
+      "activeUsers": 227.0,
+      "newUsers": 221.0,
+      "sessions": 250.0,
+      "screenPageViews": 1049.0,
+      "engagementRate": 0.756,
+      "averageSessionDuration": 67.7583
     },
     "poprzednie": {
-      "activeUsers": 164.0,
-      "newUsers": 163.0,
-      "sessions": 179.0,
-      "screenPageViews": 1352.0,
-      "engagementRate": 0.9721,
-      "averageSessionDuration": 83.2662
+      "activeUsers": 168.0,
+      "newUsers": 167.0,
+      "sessions": 183.0,
+      "screenPageViews": 1372.0,
+      "engagementRate": 0.9727,
+      "averageSessionDuration": 83.832
     }
   },
   "trend": [
-    {
-      "date": "20260911",
-      "users": 2.0,
-      "sessions": 2.0
-    },
     {
       "date": "20260912",
       "users": 1.0,
@@ -419,13 +414,18 @@
       "date": "20261209",
       "users": 11.0,
       "sessions": 11.0
+    },
+    {
+      "date": "20261210",
+      "users": 7.0,
+      "sessions": 7.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 217.0,
-      "activeUsers": 200.0
+      "sessions": 219.0,
+      "activeUsers": 202.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -444,8 +444,8 @@
     },
     {
       "sessionDefaultChannelGroup": "Paid Search",
-      "sessions": 5.0,
-      "activeUsers": 4.0
+      "sessions": 4.0,
+      "activeUsers": 3.0
     },
     {
       "sessionDefaultChannelGroup": "Unassigned",
@@ -463,13 +463,13 @@
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
       "screenPageViews": 527.0,
-      "activeUsers": 117.0
+      "activeUsers": 121.0
     },
     {
-      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
-      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 71.0,
-      "activeUsers": 14.0
+      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
+      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
+      "screenPageViews": 68.0,
+      "activeUsers": 13.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
@@ -478,9 +478,9 @@
       "activeUsers": 13.0
     },
     {
-      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
-      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 67.0,
+      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
+      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
+      "screenPageViews": 57.0,
       "activeUsers": 12.0
     },
     {
@@ -492,14 +492,14 @@
     {
       "pagePath": "/aplikacje-dedykowane/",
       "pageTitle": "Aplikacje dedykowane dla firm: wycena w 24 h | DirectWebs",
-      "screenPageViews": 30.0,
+      "screenPageViews": 26.0,
       "activeUsers": 6.0
     },
     {
       "pagePath": "/pozycjonowanie-seo/",
       "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
-      "screenPageViews": 26.0,
-      "activeUsers": 6.0
+      "screenPageViews": 21.0,
+      "activeUsers": 5.0
     },
     {
       "pagePath": "/strony-internetowe-polanica-zdroj/",
@@ -557,7 +557,7 @@
     },
     {
       "city": "Kashgar Prefecture",
-      "activeUsers": 17.0
+      "activeUsers": 15.0
     },
     {
       "city": "Beijing",
@@ -568,11 +568,11 @@
       "activeUsers": 12.0
     },
     {
-      "city": "Wroclaw",
+      "city": "Warsaw",
       "activeUsers": 8.0
     },
     {
-      "city": "Warsaw",
+      "city": "Wroclaw",
       "activeUsers": 7.0
     },
     {
@@ -584,7 +584,7 @@
       "activeUsers": 4.0
     },
     {
-      "city": "Pruszkow",
+      "city": "Ashburn",
       "activeUsers": 3.0
     }
   ]
