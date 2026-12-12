@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-11 21:14",
+  "updated": "2026-12-12 19:57",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 227.0,
-      "newUsers": 221.0,
-      "sessions": 250.0,
-      "screenPageViews": 1049.0,
-      "engagementRate": 0.756,
-      "averageSessionDuration": 67.7583
+      "activeUsers": 234.0,
+      "newUsers": 228.0,
+      "sessions": 256.0,
+      "screenPageViews": 1036.0,
+      "engagementRate": 0.7344,
+      "averageSessionDuration": 77.4946
     },
     "poprzednie": {
-      "activeUsers": 168.0,
-      "newUsers": 167.0,
+      "activeUsers": 167.0,
+      "newUsers": 166.0,
       "sessions": 183.0,
-      "screenPageViews": 1372.0,
-      "engagementRate": 0.9727,
-      "averageSessionDuration": 83.832
+      "screenPageViews": 1320.0,
+      "engagementRate": 0.9672,
+      "averageSessionDuration": 83.1838
     }
   },
   "trend": [
-    {
-      "date": "20260912",
-      "users": 1.0,
-      "sessions": 1.0
-    },
     {
       "date": "20260914",
       "users": 3.0,
@@ -419,13 +414,18 @@
       "date": "20261210",
       "users": 7.0,
       "sessions": 7.0
+    },
+    {
+      "date": "20261211",
+      "users": 11.0,
+      "sessions": 11.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 219.0,
-      "activeUsers": 202.0
+      "sessions": 226.0,
+      "activeUsers": 209.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -434,8 +434,8 @@
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
-      "sessions": 7.0,
-      "activeUsers": 7.0
+      "sessions": 8.0,
+      "activeUsers": 8.0
     },
     {
       "sessionDefaultChannelGroup": "Referral",
@@ -443,14 +443,14 @@
       "activeUsers": 4.0
     },
     {
-      "sessionDefaultChannelGroup": "Paid Search",
-      "sessions": 4.0,
-      "activeUsers": 3.0
-    },
-    {
       "sessionDefaultChannelGroup": "Unassigned",
       "sessions": 3.0,
       "activeUsers": 3.0
+    },
+    {
+      "sessionDefaultChannelGroup": "Paid Search",
+      "sessions": 2.0,
+      "activeUsers": 2.0
     },
     {
       "sessionDefaultChannelGroup": "AI Assistant",
@@ -462,25 +462,25 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 527.0,
-      "activeUsers": 121.0
+      "screenPageViews": 536.0,
+      "activeUsers": 128.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
       "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 68.0,
-      "activeUsers": 13.0
+      "screenPageViews": 69.0,
+      "activeUsers": 14.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 68.0,
-      "activeUsers": 13.0
+      "screenPageViews": 59.0,
+      "activeUsers": 12.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 57.0,
+      "screenPageViews": 48.0,
       "activeUsers": 12.0
     },
     {
@@ -553,14 +553,14 @@
   "cities": [
     {
       "city": "Singapore",
-      "activeUsers": 38.0
-    },
-    {
-      "city": "Kashgar Prefecture",
-      "activeUsers": 15.0
+      "activeUsers": 39.0
     },
     {
       "city": "Beijing",
+      "activeUsers": 16.0
+    },
+    {
+      "city": "Kashgar Prefecture",
       "activeUsers": 12.0
     },
     {
