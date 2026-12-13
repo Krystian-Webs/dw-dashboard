@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-12 19:57",
+  "updated": "2026-12-13 19:22",
   "property_id": "511078398",
   "summary": {
     "biezace": {
       "activeUsers": 234.0,
       "newUsers": 228.0,
-      "sessions": 256.0,
-      "screenPageViews": 1036.0,
-      "engagementRate": 0.7344,
-      "averageSessionDuration": 77.4946
+      "sessions": 255.0,
+      "screenPageViews": 1013.0,
+      "engagementRate": 0.7216,
+      "averageSessionDuration": 79.4583
     },
     "poprzednie": {
-      "activeUsers": 167.0,
-      "newUsers": 166.0,
-      "sessions": 183.0,
-      "screenPageViews": 1320.0,
-      "engagementRate": 0.9672,
-      "averageSessionDuration": 83.1838
+      "activeUsers": 170.0,
+      "newUsers": 169.0,
+      "sessions": 188.0,
+      "screenPageViews": 1340.0,
+      "engagementRate": 0.9681,
+      "averageSessionDuration": 80.8744
     }
   },
   "trend": [
@@ -419,17 +419,22 @@
       "date": "20261211",
       "users": 11.0,
       "sessions": 11.0
+    },
+    {
+      "date": "20261212",
+      "users": 5.0,
+      "sessions": 5.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 226.0,
-      "activeUsers": 209.0
+      "sessions": 225.0,
+      "activeUsers": 210.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 10.0,
+      "sessions": 11.0,
       "activeUsers": 7.0
     },
     {
@@ -448,12 +453,12 @@
       "activeUsers": 3.0
     },
     {
-      "sessionDefaultChannelGroup": "Paid Search",
-      "sessions": 2.0,
-      "activeUsers": 2.0
+      "sessionDefaultChannelGroup": "AI Assistant",
+      "sessions": 1.0,
+      "activeUsers": 1.0
     },
     {
-      "sessionDefaultChannelGroup": "AI Assistant",
+      "sessionDefaultChannelGroup": "Paid Search",
       "sessions": 1.0,
       "activeUsers": 1.0
     }
@@ -462,14 +467,8 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 536.0,
-      "activeUsers": 128.0
-    },
-    {
-      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
-      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 69.0,
-      "activeUsers": 14.0
+      "screenPageViews": 530.0,
+      "activeUsers": 131.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
@@ -478,16 +477,22 @@
       "activeUsers": 12.0
     },
     {
+      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
+      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
+      "screenPageViews": 54.0,
+      "activeUsers": 11.0
+    },
+    {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 48.0,
+      "screenPageViews": 44.0,
       "activeUsers": 12.0
     },
     {
       "pagePath": "/oferta/",
       "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
-      "screenPageViews": 36.0,
-      "activeUsers": 4.0
+      "screenPageViews": 37.0,
+      "activeUsers": 5.0
     },
     {
       "pagePath": "/aplikacje-dedykowane/",
@@ -557,7 +562,7 @@
     },
     {
       "city": "Beijing",
-      "activeUsers": 16.0
+      "activeUsers": 17.0
     },
     {
       "city": "Kashgar Prefecture",
@@ -573,18 +578,18 @@
     },
     {
       "city": "Wroclaw",
-      "activeUsers": 7.0
+      "activeUsers": 6.0
     },
     {
       "city": "Des Moines",
       "activeUsers": 4.0
     },
     {
-      "city": "New York",
-      "activeUsers": 4.0
+      "city": "Ashburn",
+      "activeUsers": 3.0
     },
     {
-      "city": "Ashburn",
+      "city": "Council Bluffs",
       "activeUsers": 3.0
     }
   ]
