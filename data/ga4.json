@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-13 19:22",
+  "updated": "2026-12-14 21:25",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 234.0,
-      "newUsers": 228.0,
-      "sessions": 255.0,
-      "screenPageViews": 1013.0,
-      "engagementRate": 0.7216,
-      "averageSessionDuration": 79.4583
+      "activeUsers": 240.0,
+      "newUsers": 234.0,
+      "sessions": 264.0,
+      "screenPageViews": 1019.0,
+      "engagementRate": 0.7083,
+      "averageSessionDuration": 82.4712
     },
     "poprzednie": {
-      "activeUsers": 170.0,
-      "newUsers": 169.0,
-      "sessions": 188.0,
-      "screenPageViews": 1340.0,
-      "engagementRate": 0.9681,
-      "averageSessionDuration": 80.8744
+      "activeUsers": 169.0,
+      "newUsers": 168.0,
+      "sessions": 187.0,
+      "screenPageViews": 1335.0,
+      "engagementRate": 0.9679,
+      "averageSessionDuration": 81.0964
     }
   },
   "trend": [
-    {
-      "date": "20260914",
-      "users": 3.0,
-      "sessions": 3.0
-    },
     {
       "date": "20260915",
       "users": 1.0,
@@ -424,17 +419,22 @@
       "date": "20261212",
       "users": 5.0,
       "sessions": 5.0
+    },
+    {
+      "date": "20261213",
+      "users": 10.0,
+      "sessions": 11.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 225.0,
-      "activeUsers": 210.0
+      "sessions": 232.0,
+      "activeUsers": 217.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 11.0,
+      "sessions": 14.0,
       "activeUsers": 7.0
     },
     {
@@ -456,43 +456,38 @@
       "sessionDefaultChannelGroup": "AI Assistant",
       "sessions": 1.0,
       "activeUsers": 1.0
-    },
-    {
-      "sessionDefaultChannelGroup": "Paid Search",
-      "sessions": 1.0,
-      "activeUsers": 1.0
     }
   ],
   "pages": [
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 530.0,
-      "activeUsers": 131.0
+      "screenPageViews": 538.0,
+      "activeUsers": 138.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 59.0,
-      "activeUsers": 12.0
+      "screenPageViews": 60.0,
+      "activeUsers": 13.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
       "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 54.0,
-      "activeUsers": 11.0
+      "screenPageViews": 57.0,
+      "activeUsers": 12.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 44.0,
-      "activeUsers": 12.0
+      "screenPageViews": 39.0,
+      "activeUsers": 11.0
     },
     {
       "pagePath": "/oferta/",
       "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
-      "screenPageViews": 37.0,
-      "activeUsers": 5.0
+      "screenPageViews": 34.0,
+      "activeUsers": 4.0
     },
     {
       "pagePath": "/aplikacje-dedykowane/",
@@ -558,23 +553,23 @@
   "cities": [
     {
       "city": "Singapore",
-      "activeUsers": 39.0
+      "activeUsers": 40.0
     },
     {
       "city": "Beijing",
-      "activeUsers": 17.0
-    },
-    {
-      "city": "Kashgar Prefecture",
-      "activeUsers": 12.0
+      "activeUsers": 18.0
     },
     {
       "city": "Weihai",
       "activeUsers": 12.0
     },
     {
+      "city": "Kashgar Prefecture",
+      "activeUsers": 11.0
+    },
+    {
       "city": "Warsaw",
-      "activeUsers": 8.0
+      "activeUsers": 9.0
     },
     {
       "city": "Wroclaw",
@@ -585,11 +580,11 @@
       "activeUsers": 4.0
     },
     {
-      "city": "Ashburn",
-      "activeUsers": 3.0
+      "city": "Puteaux",
+      "activeUsers": 4.0
     },
     {
-      "city": "Council Bluffs",
+      "city": "Ashburn",
       "activeUsers": 3.0
     }
   ]
