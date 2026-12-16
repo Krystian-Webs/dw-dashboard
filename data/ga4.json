@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 00:38",
+  "updated": "2026-12-16 15:33",
   "property_id": "511078398",
   "summary": {
     "biezace": {
@@ -569,7 +569,7 @@
     },
     {
       "city": "Warsaw",
-      "activeUsers": 7.0
+      "activeUsers": 8.0
     },
     {
       "city": "Wroclaw",
@@ -581,6 +581,10 @@
     },
     {
       "city": "Ashburn",
+      "activeUsers": 3.0
+    },
+    {
+      "city": "Council Bluffs",
       "activeUsers": 3.0
     }
   ]
