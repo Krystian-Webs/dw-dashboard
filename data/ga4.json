@@ -1,35 +1,25 @@
 {
-  "updated": "2026-12-14 21:25",
+  "updated": "2026-12-16 00:38",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 240.0,
-      "newUsers": 234.0,
-      "sessions": 264.0,
-      "screenPageViews": 1019.0,
-      "engagementRate": 0.7083,
-      "averageSessionDuration": 82.4712
+      "activeUsers": 259.0,
+      "newUsers": 253.0,
+      "sessions": 278.0,
+      "screenPageViews": 906.0,
+      "engagementRate": 0.6367,
+      "averageSessionDuration": 62.4939
     },
     "poprzednie": {
-      "activeUsers": 169.0,
-      "newUsers": 168.0,
-      "sessions": 187.0,
-      "screenPageViews": 1335.0,
-      "engagementRate": 0.9679,
-      "averageSessionDuration": 81.0964
+      "activeUsers": 180.0,
+      "newUsers": 179.0,
+      "sessions": 206.0,
+      "screenPageViews": 1479.0,
+      "engagementRate": 0.9612,
+      "averageSessionDuration": 98.4373
     }
   },
   "trend": [
-    {
-      "date": "20260915",
-      "users": 1.0,
-      "sessions": 1.0
-    },
-    {
-      "date": "20260916",
-      "users": 1.0,
-      "sessions": 1.0
-    },
     {
       "date": "20260917",
       "users": 2.0,
@@ -424,13 +414,23 @@
       "date": "20261213",
       "users": 10.0,
       "sessions": 11.0
+    },
+    {
+      "date": "20261214",
+      "users": 18.0,
+      "sessions": 19.0
+    },
+    {
+      "date": "20261215",
+      "users": 14.0,
+      "sessions": 15.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 232.0,
-      "activeUsers": 217.0
+      "sessions": 240.0,
+      "activeUsers": 231.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -439,8 +439,8 @@
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
-      "sessions": 8.0,
-      "activeUsers": 8.0
+      "sessions": 11.0,
+      "activeUsers": 11.0
     },
     {
       "sessionDefaultChannelGroup": "Referral",
@@ -448,40 +448,28 @@
       "activeUsers": 4.0
     },
     {
-      "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 3.0,
+      "sessionDefaultChannelGroup": "AI Assistant",
+      "sessions": 4.0,
       "activeUsers": 3.0
     },
     {
-      "sessionDefaultChannelGroup": "AI Assistant",
-      "sessions": 1.0,
-      "activeUsers": 1.0
+      "sessionDefaultChannelGroup": "Unassigned",
+      "sessions": 3.0,
+      "activeUsers": 3.0
     }
   ],
   "pages": [
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 538.0,
-      "activeUsers": 138.0
-    },
-    {
-      "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
-      "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 60.0,
-      "activeUsers": 13.0
-    },
-    {
-      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
-      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 57.0,
-      "activeUsers": 12.0
+      "screenPageViews": 489.0,
+      "activeUsers": 149.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 39.0,
-      "activeUsers": 11.0
+      "screenPageViews": 40.0,
+      "activeUsers": 12.0
     },
     {
       "pagePath": "/oferta/",
@@ -490,14 +478,26 @@
       "activeUsers": 4.0
     },
     {
-      "pagePath": "/aplikacje-dedykowane/",
-      "pageTitle": "Aplikacje dedykowane dla firm: wycena w 24 h | DirectWebs",
-      "screenPageViews": 26.0,
-      "activeUsers": 6.0
+      "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
+      "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
+      "screenPageViews": 32.0,
+      "activeUsers": 9.0
+    },
+    {
+      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
+      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
+      "screenPageViews": 27.0,
+      "activeUsers": 9.0
     },
     {
       "pagePath": "/pozycjonowanie-seo/",
       "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
+      "screenPageViews": 22.0,
+      "activeUsers": 6.0
+    },
+    {
+      "pagePath": "/aplikacje-dedykowane/",
+      "pageTitle": "Aplikacje dedykowane dla firm: wycena w 24 h | DirectWebs",
       "screenPageViews": 21.0,
       "activeUsers": 5.0
     },
@@ -522,8 +522,8 @@
     {
       "pagePath": "/o-mnie-strony-internetowe-klodzko/",
       "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
-      "screenPageViews": 16.0,
-      "activeUsers": 4.0
+      "screenPageViews": 17.0,
+      "activeUsers": 9.0
     },
     {
       "pagePath": "/strony-internetowe-dzierzoniow/",
@@ -557,7 +557,7 @@
     },
     {
       "city": "Beijing",
-      "activeUsers": 18.0
+      "activeUsers": 23.0
     },
     {
       "city": "Weihai",
@@ -565,19 +565,15 @@
     },
     {
       "city": "Kashgar Prefecture",
-      "activeUsers": 11.0
-    },
-    {
-      "city": "Warsaw",
       "activeUsers": 9.0
     },
     {
-      "city": "Wroclaw",
-      "activeUsers": 6.0
+      "city": "Warsaw",
+      "activeUsers": 7.0
     },
     {
-      "city": "Des Moines",
-      "activeUsers": 4.0
+      "city": "Wroclaw",
+      "activeUsers": 7.0
     },
     {
       "city": "Puteaux",
