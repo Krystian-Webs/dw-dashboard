@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-16 15:33",
+  "updated": "2026-12-17 11:10",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 259.0,
-      "newUsers": 253.0,
-      "sessions": 278.0,
-      "screenPageViews": 906.0,
-      "engagementRate": 0.6367,
-      "averageSessionDuration": 62.4939
+      "activeUsers": 257.0,
+      "newUsers": 251.0,
+      "sessions": 274.0,
+      "screenPageViews": 827.0,
+      "engagementRate": 0.6204,
+      "averageSessionDuration": 57.052
     },
     "poprzednie": {
       "activeUsers": 180.0,
       "newUsers": 179.0,
-      "sessions": 206.0,
-      "screenPageViews": 1479.0,
-      "engagementRate": 0.9612,
-      "averageSessionDuration": 98.4373
+      "sessions": 209.0,
+      "screenPageViews": 1533.0,
+      "engagementRate": 0.9617,
+      "averageSessionDuration": 111.7219
     }
   },
   "trend": [
-    {
-      "date": "20260917",
-      "users": 2.0,
-      "sessions": 2.0
-    },
     {
       "date": "20260918",
       "users": 5.0,
@@ -424,13 +419,18 @@
       "date": "20261215",
       "users": 14.0,
       "sessions": 15.0
+    },
+    {
+      "date": "20261216",
+      "users": 4.0,
+      "sessions": 4.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 240.0,
-      "activeUsers": 231.0
+      "sessions": 238.0,
+      "activeUsers": 232.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -439,17 +439,17 @@
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
-      "sessions": 11.0,
-      "activeUsers": 11.0
-    },
-    {
-      "sessionDefaultChannelGroup": "Referral",
-      "sessions": 6.0,
-      "activeUsers": 4.0
+      "sessions": 9.0,
+      "activeUsers": 9.0
     },
     {
       "sessionDefaultChannelGroup": "AI Assistant",
-      "sessions": 4.0,
+      "sessions": 5.0,
+      "activeUsers": 3.0
+    },
+    {
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 5.0,
       "activeUsers": 3.0
     },
     {
@@ -462,26 +462,14 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 489.0,
+      "screenPageViews": 447.0,
       "activeUsers": 149.0
-    },
-    {
-      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
-      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 40.0,
-      "activeUsers": 12.0
-    },
-    {
-      "pagePath": "/oferta/",
-      "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
-      "screenPageViews": 34.0,
-      "activeUsers": 4.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 32.0,
-      "activeUsers": 9.0
+      "screenPageViews": 33.0,
+      "activeUsers": 10.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
@@ -490,9 +478,15 @@
       "activeUsers": 9.0
     },
     {
+      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
+      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
+      "screenPageViews": 25.0,
+      "activeUsers": 9.0
+    },
+    {
       "pagePath": "/pozycjonowanie-seo/",
       "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
-      "screenPageViews": 22.0,
+      "screenPageViews": 23.0,
       "activeUsers": 6.0
     },
     {
@@ -544,6 +538,12 @@
       "activeUsers": 4.0
     },
     {
+      "pagePath": "/oferta/",
+      "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
+      "screenPageViews": 9.0,
+      "activeUsers": 3.0
+    },
+    {
       "pagePath": "/strony-internetowe-wroclaw/",
       "pageTitle": "Strony internetowe Wrocław od 1500 zł | DirectWebs",
       "screenPageViews": 8.0,
@@ -553,7 +553,7 @@
   "cities": [
     {
       "city": "Singapore",
-      "activeUsers": 40.0
+      "activeUsers": 41.0
     },
     {
       "city": "Beijing",
@@ -565,7 +565,7 @@
     },
     {
       "city": "Kashgar Prefecture",
-      "activeUsers": 9.0
+      "activeUsers": 8.0
     },
     {
       "city": "Warsaw",
@@ -580,11 +580,11 @@
       "activeUsers": 4.0
     },
     {
-      "city": "Ashburn",
+      "city": "Council Bluffs",
       "activeUsers": 3.0
     },
     {
-      "city": "Council Bluffs",
+      "city": "Poznan",
       "activeUsers": 3.0
     }
   ]
