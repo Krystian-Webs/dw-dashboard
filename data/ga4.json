@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-17 11:10",
+  "updated": "2026-12-18 10:43",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 257.0,
-      "newUsers": 251.0,
-      "sessions": 274.0,
-      "screenPageViews": 827.0,
-      "engagementRate": 0.6204,
-      "averageSessionDuration": 57.052
+      "activeUsers": 254.0,
+      "newUsers": 249.0,
+      "sessions": 270.0,
+      "screenPageViews": 774.0,
+      "engagementRate": 0.5963,
+      "averageSessionDuration": 57.3405
     },
     "poprzednie": {
-      "activeUsers": 180.0,
-      "newUsers": 179.0,
-      "sessions": 209.0,
-      "screenPageViews": 1533.0,
-      "engagementRate": 0.9617,
-      "averageSessionDuration": 111.7219
+      "activeUsers": 188.0,
+      "newUsers": 186.0,
+      "sessions": 218.0,
+      "screenPageViews": 1572.0,
+      "engagementRate": 0.9587,
+      "averageSessionDuration": 105.9179
     }
   },
   "trend": [
-    {
-      "date": "20260918",
-      "users": 5.0,
-      "sessions": 7.0
-    },
     {
       "date": "20260919",
       "users": 1.0,
@@ -424,18 +419,23 @@
       "date": "20261216",
       "users": 4.0,
       "sessions": 4.0
+    },
+    {
+      "date": "20261217",
+      "users": 6.0,
+      "sessions": 6.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 238.0,
-      "activeUsers": 232.0
+      "sessions": 237.0,
+      "activeUsers": 231.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 14.0,
-      "activeUsers": 7.0
+      "sessions": 12.0,
+      "activeUsers": 6.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
@@ -454,16 +454,16 @@
     },
     {
       "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 3.0,
-      "activeUsers": 3.0
+      "sessions": 2.0,
+      "activeUsers": 2.0
     }
   ],
   "pages": [
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 447.0,
-      "activeUsers": 149.0
+      "screenPageViews": 431.0,
+      "activeUsers": 150.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
@@ -475,12 +475,6 @@
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
       "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
       "screenPageViews": 27.0,
-      "activeUsers": 9.0
-    },
-    {
-      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
-      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 25.0,
       "activeUsers": 9.0
     },
     {
@@ -496,28 +490,16 @@
       "activeUsers": 5.0
     },
     {
-      "pagePath": "/strony-internetowe-polanica-zdroj/",
-      "pageTitle": "Strony internetowe Polanica-Zdrój od 1500 zł | DirectWebs",
-      "screenPageViews": 21.0,
-      "activeUsers": 5.0
-    },
-    {
       "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
       "pageTitle": "Page Not Found - DirectWebs",
       "screenPageViews": 20.0,
       "activeUsers": 4.0
     },
     {
-      "pagePath": "/pozycjonowanie-w-ai-7-krokow-do-klientow-z-chatgpt/",
-      "pageTitle": "Pozycjonowanie w AI: 7 kroków do klientów z ChatGPT",
+      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
+      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
       "screenPageViews": 20.0,
-      "activeUsers": 4.0
-    },
-    {
-      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
-      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
-      "screenPageViews": 17.0,
-      "activeUsers": 9.0
+      "activeUsers": 8.0
     },
     {
       "pagePath": "/strony-internetowe-dzierzoniow/",
@@ -526,10 +508,22 @@
       "activeUsers": 4.0
     },
     {
+      "pagePath": "/strony-internetowe-polanica-zdroj/",
+      "pageTitle": "Strony internetowe Polanica-Zdrój od 1500 zł | DirectWebs",
+      "screenPageViews": 16.0,
+      "activeUsers": 4.0
+    },
+    {
       "pagePath": "/blog-wordpress-projekty-graficzne-seo/",
       "pageTitle": "Blog o stronach WWW, SEO i marketingu 2026 | DirectWebs",
       "screenPageViews": 12.0,
       "activeUsers": 3.0
+    },
+    {
+      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
+      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
+      "screenPageViews": 12.0,
+      "activeUsers": 8.0
     },
     {
       "pagePath": "/strony-internetowe-nowa-ruda/",
@@ -548,24 +542,26 @@
       "pageTitle": "Strony internetowe Wrocław od 1500 zł | DirectWebs",
       "screenPageViews": 8.0,
       "activeUsers": 3.0
+    },
+    {
+      "pagePath": "/redesign-strony-internetowej-fort-run/",
+      "pageTitle": "Redesign strony internetowej: nowa odsłona Fort Run",
+      "screenPageViews": 6.0,
+      "activeUsers": 2.0
     }
   ],
   "cities": [
     {
       "city": "Singapore",
-      "activeUsers": 41.0
+      "activeUsers": 40.0
     },
     {
       "city": "Beijing",
-      "activeUsers": 23.0
+      "activeUsers": 24.0
     },
     {
       "city": "Weihai",
       "activeUsers": 12.0
-    },
-    {
-      "city": "Kashgar Prefecture",
-      "activeUsers": 8.0
     },
     {
       "city": "Warsaw",
@@ -577,7 +573,11 @@
     },
     {
       "city": "Puteaux",
-      "activeUsers": 4.0
+      "activeUsers": 6.0
+    },
+    {
+      "city": "Kashgar Prefecture",
+      "activeUsers": 5.0
     },
     {
       "city": "Council Bluffs",
