@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-19 10:14",
+  "updated": "2026-12-20 10:19",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 253.0,
-      "newUsers": 248.0,
-      "sessions": 267.0,
-      "screenPageViews": 738.0,
-      "engagementRate": 0.5768,
-      "averageSessionDuration": 55.2854
+      "activeUsers": 259.0,
+      "newUsers": 255.0,
+      "sessions": 272.0,
+      "screenPageViews": 736.0,
+      "engagementRate": 0.5625,
+      "averageSessionDuration": 53.8869
     },
     "poprzednie": {
-      "activeUsers": 168.0,
+      "activeUsers": 170.0,
       "newUsers": 166.0,
-      "sessions": 198.0,
-      "screenPageViews": 1395.0,
-      "engagementRate": 0.9596,
-      "averageSessionDuration": 112.9847
+      "sessions": 200.0,
+      "screenPageViews": 1375.0,
+      "engagementRate": 0.955,
+      "averageSessionDuration": 106.5553
     }
   },
   "trend": [
-    {
-      "date": "20260920",
-      "users": 7.0,
-      "sessions": 7.0
-    },
     {
       "date": "20260921",
       "users": 2.0,
@@ -424,17 +419,22 @@
       "date": "20261218",
       "users": 4.0,
       "sessions": 4.0
+    },
+    {
+      "date": "20261219",
+      "users": 8.0,
+      "sessions": 8.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 236.0,
-      "activeUsers": 231.0
+      "sessions": 243.0,
+      "activeUsers": 238.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 11.0,
+      "sessions": 10.0,
       "activeUsers": 6.0
     },
     {
@@ -454,16 +454,16 @@
     },
     {
       "sessionDefaultChannelGroup": "Unassigned",
-      "sessions": 2.0,
-      "activeUsers": 2.0
+      "sessions": 1.0,
+      "activeUsers": 1.0
     }
   ],
   "pages": [
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 415.0,
-      "activeUsers": 152.0
+      "screenPageViews": 410.0,
+      "activeUsers": 155.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
@@ -476,6 +476,12 @@
       "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
       "screenPageViews": 23.0,
       "activeUsers": 6.0
+    },
+    {
+      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
+      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
+      "screenPageViews": 23.0,
+      "activeUsers": 11.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
@@ -494,12 +500,6 @@
       "pageTitle": "Page Not Found - DirectWebs",
       "screenPageViews": 20.0,
       "activeUsers": 4.0
-    },
-    {
-      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
-      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 20.0,
-      "activeUsers": 8.0
     },
     {
       "pagePath": "/strony-internetowe-dzierzoniow/",
@@ -553,7 +553,7 @@
   "cities": [
     {
       "city": "Singapore",
-      "activeUsers": 40.0
+      "activeUsers": 41.0
     },
     {
       "city": "Beijing",
@@ -584,8 +584,8 @@
       "activeUsers": 3.0
     },
     {
-      "city": "Ashburn",
-      "activeUsers": 2.0
+      "city": "Tirana",
+      "activeUsers": 3.0
     }
   ]
 }
