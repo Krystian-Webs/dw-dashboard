@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-23 11:44",
+  "updated": "2026-12-24 11:50",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 252.0,
-      "newUsers": 248.0,
-      "sessions": 266.0,
-      "screenPageViews": 621.0,
-      "engagementRate": 0.485,
-      "averageSessionDuration": 54.3269
+      "activeUsers": 251.0,
+      "newUsers": 247.0,
+      "sessions": 265.0,
+      "screenPageViews": 591.0,
+      "engagementRate": 0.4566,
+      "averageSessionDuration": 64.5927
     },
     "poprzednie": {
-      "activeUsers": 188.0,
-      "newUsers": 184.0,
-      "sessions": 216.0,
-      "screenPageViews": 1334.0,
-      "engagementRate": 0.963,
-      "averageSessionDuration": 79.9872
+      "activeUsers": 193.0,
+      "newUsers": 189.0,
+      "sessions": 221.0,
+      "screenPageViews": 1350.0,
+      "engagementRate": 0.9638,
+      "averageSessionDuration": 78.423
     }
   },
   "trend": [
@@ -424,13 +424,18 @@
       "date": "20261222",
       "users": 7.0,
       "sessions": 7.0
+    },
+    {
+      "date": "20261223",
+      "users": 10.0,
+      "sessions": 11.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 236.0,
-      "activeUsers": 230.0
+      "sessions": 233.0,
+      "activeUsers": 228.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -438,19 +443,19 @@
       "activeUsers": 6.0
     },
     {
-      "sessionDefaultChannelGroup": "Organic Social",
+      "sessionDefaultChannelGroup": "Referral",
       "sessions": 8.0,
-      "activeUsers": 8.0
+      "activeUsers": 5.0
     },
     {
-      "sessionDefaultChannelGroup": "Referral",
-      "sessions": 6.0,
-      "activeUsers": 4.0
+      "sessionDefaultChannelGroup": "Organic Social",
+      "sessions": 7.0,
+      "activeUsers": 7.0
     },
     {
       "sessionDefaultChannelGroup": "AI Assistant",
-      "sessions": 5.0,
-      "activeUsers": 3.0
+      "sessions": 6.0,
+      "activeUsers": 4.0
     },
     {
       "sessionDefaultChannelGroup": "Unassigned",
@@ -462,55 +467,49 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 388.0,
-      "activeUsers": 162.0
+      "screenPageViews": 364.0,
+      "activeUsers": 158.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 28.0,
-      "activeUsers": 9.0
-    },
-    {
-      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
-      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 18.0,
+      "screenPageViews": 29.0,
       "activeUsers": 10.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
       "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 17.0,
-      "activeUsers": 7.0
+      "screenPageViews": 20.0,
+      "activeUsers": 9.0
     },
     {
-      "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
-      "pageTitle": "Page Not Found - DirectWebs",
-      "screenPageViews": 15.0,
-      "activeUsers": 3.0
+      "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
+      "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
+      "screenPageViews": 20.0,
+      "activeUsers": 11.0
     },
     {
-      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
-      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
-      "screenPageViews": 12.0,
-      "activeUsers": 8.0
+      "pagePath": "/",
+      "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
+      "screenPageViews": 13.0,
+      "activeUsers": 11.0
     },
     {
       "pagePath": "/aplikacje-dedykowane/",
       "pageTitle": "Aplikacje dedykowane dla firm: wycena w 24 h | DirectWebs",
-      "screenPageViews": 11.0,
-      "activeUsers": 3.0
+      "screenPageViews": 13.0,
+      "activeUsers": 4.0
     },
     {
-      "pagePath": "/strony-internetowe-dzierzoniow/",
-      "pageTitle": "Strony internetowe Dzierżoniów od 1500 zł | DirectWebs",
-      "screenPageViews": 11.0,
-      "activeUsers": 3.0
+      "pagePath": "/o-mnie-strony-internetowe-klodzko/",
+      "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
+      "screenPageViews": 13.0,
+      "activeUsers": 9.0
     },
     {
-      "pagePath": "/blog-wordpress-projekty-graficzne-seo/",
-      "pageTitle": "Blog o stronach WWW, SEO i marketingu 2026 | DirectWebs",
-      "screenPageViews": 8.0,
+      "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
+      "pageTitle": "Page Not Found - DirectWebs",
+      "screenPageViews": 10.0,
       "activeUsers": 2.0
     },
     {
@@ -520,10 +519,22 @@
       "activeUsers": 3.0
     },
     {
+      "pagePath": "/strony-internetowe-dzierzoniow/",
+      "pageTitle": "Strony internetowe Dzierżoniów od 1500 zł | DirectWebs",
+      "screenPageViews": 7.0,
+      "activeUsers": 3.0
+    },
+    {
       "pagePath": "/strony-internetowe-nowa-ruda/",
       "pageTitle": "Strony internetowe Nowa Ruda od 1500 zł | DirectWebs",
       "screenPageViews": 7.0,
       "activeUsers": 3.0
+    },
+    {
+      "pagePath": "/oferta/",
+      "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
+      "screenPageViews": 6.0,
+      "activeUsers": 4.0
     },
     {
       "pagePath": "/redesign-strony-internetowej-fort-run/",
@@ -542,22 +553,16 @@
       "pageTitle": "Google analytics 4 wordpress: prosty poradnik (2026) - DirectWebs",
       "screenPageViews": 5.0,
       "activeUsers": 1.0
-    },
-    {
-      "pagePath": "/ile-kosztuje-strona-internetowa-2026/",
-      "pageTitle": "Ile kosztuje strona internetowa w 2026? Cennik | DirectWebs",
-      "screenPageViews": 5.0,
-      "activeUsers": 1.0
     }
   ],
   "cities": [
     {
-      "city": "Beijing",
-      "activeUsers": 28.0
+      "city": "Singapore",
+      "activeUsers": 29.0
     },
     {
-      "city": "Singapore",
-      "activeUsers": 26.0
+      "city": "Beijing",
+      "activeUsers": 27.0
     },
     {
       "city": "Weihai",
@@ -565,26 +570,26 @@
     },
     {
       "city": "Warsaw",
-      "activeUsers": 8.0
-    },
-    {
-      "city": "Wroclaw",
-      "activeUsers": 7.0
+      "activeUsers": 10.0
     },
     {
       "city": "Puteaux",
+      "activeUsers": 7.0
+    },
+    {
+      "city": "Wroclaw",
       "activeUsers": 6.0
     },
     {
       "city": "Poznan",
-      "activeUsers": 3.0
-    },
-    {
-      "city": "Tirana",
-      "activeUsers": 3.0
+      "activeUsers": 4.0
     },
     {
       "city": "Waukesha",
+      "activeUsers": 4.0
+    },
+    {
+      "city": "Tirana",
       "activeUsers": 3.0
     }
   ]
