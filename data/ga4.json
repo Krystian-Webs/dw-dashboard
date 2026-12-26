@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-25 11:43",
+  "updated": "2026-12-26 11:12",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 247.0,
-      "newUsers": 243.0,
-      "sessions": 261.0,
-      "screenPageViews": 555.0,
-      "engagementRate": 0.4368,
-      "averageSessionDuration": 65.5018
+      "activeUsers": 238.0,
+      "newUsers": 234.0,
+      "sessions": 251.0,
+      "screenPageViews": 484.0,
+      "engagementRate": 0.3984,
+      "averageSessionDuration": 67.4358
     },
     "poprzednie": {
-      "activeUsers": 197.0,
-      "newUsers": 193.0,
-      "sessions": 223.0,
-      "screenPageViews": 1350.0,
-      "engagementRate": 0.9686,
-      "averageSessionDuration": 70.0587
+      "activeUsers": 203.0,
+      "newUsers": 198.0,
+      "sessions": 229.0,
+      "screenPageViews": 1365.0,
+      "engagementRate": 0.9694,
+      "averageSessionDuration": 62.5218
     }
   },
   "trend": [
-    {
-      "date": "20260926",
-      "users": 4.0,
-      "sessions": 4.0
-    },
     {
       "date": "20260930",
       "users": 1.0,
@@ -429,17 +424,22 @@
       "date": "20261224",
       "users": 4.0,
       "sessions": 4.0
+    },
+    {
+      "date": "20261225",
+      "users": 4.0,
+      "sessions": 4.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 229.0,
-      "activeUsers": 224.0
+      "sessions": 220.0,
+      "activeUsers": 215.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 10.0,
+      "sessions": 9.0,
       "activeUsers": 6.0
     },
     {
@@ -467,14 +467,14 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 334.0,
-      "activeUsers": 152.0
+      "screenPageViews": 269.0,
+      "activeUsers": 140.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 29.0,
-      "activeUsers": 10.0
+      "screenPageViews": 30.0,
+      "activeUsers": 11.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
@@ -491,26 +491,14 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
-      "screenPageViews": 15.0,
-      "activeUsers": 13.0
+      "screenPageViews": 18.0,
+      "activeUsers": 16.0
     },
     {
       "pagePath": "/o-mnie-strony-internetowe-klodzko/",
       "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
       "screenPageViews": 13.0,
       "activeUsers": 9.0
-    },
-    {
-      "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
-      "pageTitle": "Page Not Found - DirectWebs",
-      "screenPageViews": 10.0,
-      "activeUsers": 2.0
-    },
-    {
-      "pagePath": "/aplikacje-dedykowane/",
-      "pageTitle": "Aplikacje dedykowane dla firm: wycena w 24 h | DirectWebs",
-      "screenPageViews": 9.0,
-      "activeUsers": 4.0
     },
     {
       "pagePath": "/pozycjonowanie-seo/",
@@ -549,8 +537,20 @@
       "activeUsers": 2.0
     },
     {
+      "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
+      "pageTitle": "Page Not Found - DirectWebs",
+      "screenPageViews": 5.0,
+      "activeUsers": 1.0
+    },
+    {
       "pagePath": "/google-analytics-4-wordpress/",
       "pageTitle": "Google analytics 4 wordpress: prosty poradnik (2026) - DirectWebs",
+      "screenPageViews": 5.0,
+      "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/sklep-internetowy-platnosci-online/",
+      "pageTitle": "Sklep internetowy płatności online: BLIK, PayU, P24",
       "screenPageViews": 5.0,
       "activeUsers": 1.0
     }
@@ -562,7 +562,7 @@
     },
     {
       "city": "Singapore",
-      "activeUsers": 28.0
+      "activeUsers": 24.0
     },
     {
       "city": "Weihai",
@@ -574,7 +574,7 @@
     },
     {
       "city": "Puteaux",
-      "activeUsers": 7.0
+      "activeUsers": 8.0
     },
     {
       "city": "Wroclaw",
@@ -589,7 +589,7 @@
       "activeUsers": 4.0
     },
     {
-      "city": "Tirana",
+      "city": "Ashburn",
       "activeUsers": 3.0
     }
   ]
