@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-26 11:12",
+  "updated": "2026-12-27 11:21",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 238.0,
-      "newUsers": 234.0,
-      "sessions": 251.0,
-      "screenPageViews": 484.0,
-      "engagementRate": 0.3984,
-      "averageSessionDuration": 67.4358
+      "activeUsers": 236.0,
+      "newUsers": 232.0,
+      "sessions": 248.0,
+      "screenPageViews": 458.0,
+      "engagementRate": 0.3831,
+      "averageSessionDuration": 68.115
     },
     "poprzednie": {
-      "activeUsers": 203.0,
-      "newUsers": 198.0,
-      "sessions": 229.0,
-      "screenPageViews": 1365.0,
-      "engagementRate": 0.9694,
-      "averageSessionDuration": 62.5218
+      "activeUsers": 204.0,
+      "newUsers": 199.0,
+      "sessions": 231.0,
+      "screenPageViews": 1375.0,
+      "engagementRate": 0.9697,
+      "averageSessionDuration": 62.0674
     }
   },
   "trend": [
@@ -429,13 +429,18 @@
       "date": "20261225",
       "users": 4.0,
       "sessions": 4.0
+    },
+    {
+      "date": "20261226",
+      "users": 3.0,
+      "sessions": 3.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 220.0,
-      "activeUsers": 215.0
+      "sessions": 217.0,
+      "activeUsers": 213.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -467,14 +472,20 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 269.0,
-      "activeUsers": 140.0
+      "screenPageViews": 239.0,
+      "activeUsers": 135.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
       "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 30.0,
-      "activeUsers": 11.0
+      "screenPageViews": 31.0,
+      "activeUsers": 12.0
+    },
+    {
+      "pagePath": "/",
+      "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
+      "screenPageViews": 21.0,
+      "activeUsers": 18.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
@@ -487,12 +498,6 @@
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
       "screenPageViews": 20.0,
       "activeUsers": 11.0
-    },
-    {
-      "pagePath": "/",
-      "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
-      "screenPageViews": 18.0,
-      "activeUsers": 16.0
     },
     {
       "pagePath": "/o-mnie-strony-internetowe-klodzko/",
@@ -558,7 +563,7 @@
   "cities": [
     {
       "city": "Beijing",
-      "activeUsers": 28.0
+      "activeUsers": 29.0
     },
     {
       "city": "Singapore",
