@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-27 11:21",
+  "updated": "2026-12-28 13:35",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 236.0,
-      "newUsers": 232.0,
-      "sessions": 248.0,
-      "screenPageViews": 458.0,
-      "engagementRate": 0.3831,
-      "averageSessionDuration": 68.115
+      "activeUsers": 230.0,
+      "newUsers": 226.0,
+      "sessions": 242.0,
+      "screenPageViews": 393.0,
+      "engagementRate": 0.3388,
+      "averageSessionDuration": 69.7761
     },
     "poprzednie": {
-      "activeUsers": 204.0,
-      "newUsers": 199.0,
-      "sessions": 231.0,
-      "screenPageViews": 1375.0,
-      "engagementRate": 0.9697,
-      "averageSessionDuration": 62.0674
+      "activeUsers": 216.0,
+      "newUsers": 211.0,
+      "sessions": 242.0,
+      "screenPageViews": 1429.0,
+      "engagementRate": 0.9752,
+      "averageSessionDuration": 59.3224
     }
   },
   "trend": [
@@ -434,13 +434,18 @@
       "date": "20261226",
       "users": 3.0,
       "sessions": 3.0
+    },
+    {
+      "date": "20261227",
+      "users": 9.0,
+      "sessions": 9.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 217.0,
-      "activeUsers": 213.0
+      "sessions": 211.0,
+      "activeUsers": 207.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -472,55 +477,43 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 239.0,
-      "activeUsers": 135.0
-    },
-    {
-      "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
-      "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 31.0,
-      "activeUsers": 12.0
+      "screenPageViews": 209.0,
+      "activeUsers": 129.0
     },
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
-      "screenPageViews": 21.0,
-      "activeUsers": 18.0
+      "screenPageViews": 28.0,
+      "activeUsers": 25.0
+    },
+    {
+      "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
+      "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
+      "screenPageViews": 26.0,
+      "activeUsers": 11.0
     },
     {
       "pagePath": "/portfolio-projektow-i-stron-internetowych/",
       "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 20.0,
-      "activeUsers": 9.0
+      "screenPageViews": 15.0,
+      "activeUsers": 8.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 20.0,
-      "activeUsers": 11.0
+      "screenPageViews": 15.0,
+      "activeUsers": 10.0
     },
     {
       "pagePath": "/o-mnie-strony-internetowe-klodzko/",
       "pageTitle": "O mnie: strony internetowe Kłodzko, WordPress i SEO",
-      "screenPageViews": 13.0,
-      "activeUsers": 9.0
+      "screenPageViews": 8.0,
+      "activeUsers": 8.0
     },
     {
       "pagePath": "/pozycjonowanie-seo/",
       "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
       "screenPageViews": 8.0,
-      "activeUsers": 3.0
-    },
-    {
-      "pagePath": "/strony-internetowe-dzierzoniow/",
-      "pageTitle": "Strony internetowe Dzierżoniów od 1500 zł | DirectWebs",
-      "screenPageViews": 7.0,
-      "activeUsers": 3.0
-    },
-    {
-      "pagePath": "/strony-internetowe-nowa-ruda/",
-      "pageTitle": "Strony internetowe Nowa Ruda od 1500 zł | DirectWebs",
-      "screenPageViews": 7.0,
       "activeUsers": 3.0
     },
     {
@@ -536,18 +529,6 @@
       "activeUsers": 2.0
     },
     {
-      "pagePath": "/strony-internetowe-polanica-zdroj/",
-      "pageTitle": "Strony internetowe Polanica-Zdrój od 1500 zł | DirectWebs",
-      "screenPageViews": 6.0,
-      "activeUsers": 2.0
-    },
-    {
-      "pagePath": "/audyt-techniczny-strony-ahrefs-100/",
-      "pageTitle": "Page Not Found - DirectWebs",
-      "screenPageViews": 5.0,
-      "activeUsers": 1.0
-    },
-    {
       "pagePath": "/google-analytics-4-wordpress/",
       "pageTitle": "Google analytics 4 wordpress: prosty poradnik (2026) - DirectWebs",
       "screenPageViews": 5.0,
@@ -558,16 +539,40 @@
       "pageTitle": "Sklep internetowy płatności online: BLIK, PayU, P24",
       "screenPageViews": 5.0,
       "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/strona-internetowa-dla-autoryzowanego-dealera-yamaha-fun-power/",
+      "pageTitle": "Jak stworzyliśmy stronę dla Fun&Power - DirectWebs",
+      "screenPageViews": 5.0,
+      "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/tworzenie-stron-internetowych-dla-firm/",
+      "pageTitle": "Tworzenie stron internetowych dla firm – DirectWebs",
+      "screenPageViews": 5.0,
+      "activeUsers": 1.0
+    },
+    {
+      "pagePath": "/aplikacje-dedykowane/",
+      "pageTitle": "Aplikacje dedykowane dla firm: wycena w 24 h | DirectWebs",
+      "screenPageViews": 4.0,
+      "activeUsers": 3.0
+    },
+    {
+      "pagePath": "/jak-stworzylismy-strone-dla-biznes-w-social/",
+      "pageTitle": "Jak stworzyliśmy stronę dla Biznes w Social - DirectWebs",
+      "screenPageViews": 3.0,
+      "activeUsers": 3.0
     }
   ],
   "cities": [
     {
       "city": "Beijing",
-      "activeUsers": 29.0
+      "activeUsers": 31.0
     },
     {
       "city": "Singapore",
-      "activeUsers": 24.0
+      "activeUsers": 16.0
     },
     {
       "city": "Weihai",
@@ -579,18 +584,18 @@
     },
     {
       "city": "Puteaux",
-      "activeUsers": 8.0
+      "activeUsers": 7.0
     },
     {
       "city": "Wroclaw",
       "activeUsers": 6.0
     },
     {
-      "city": "Poznan",
-      "activeUsers": 4.0
+      "city": "Waukesha",
+      "activeUsers": 5.0
     },
     {
-      "city": "Waukesha",
+      "city": "Poznan",
       "activeUsers": 4.0
     },
     {
