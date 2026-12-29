@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-28 13:35",
+  "updated": "2026-12-29 12:56",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 230.0,
-      "newUsers": 226.0,
+      "activeUsers": 232.0,
+      "newUsers": 228.0,
       "sessions": 242.0,
-      "screenPageViews": 393.0,
-      "engagementRate": 0.3388,
-      "averageSessionDuration": 69.7761
+      "screenPageViews": 320.0,
+      "engagementRate": 0.2934,
+      "averageSessionDuration": 67.1039
     },
     "poprzednie": {
-      "activeUsers": 216.0,
-      "newUsers": 211.0,
-      "sessions": 242.0,
-      "screenPageViews": 1429.0,
-      "engagementRate": 0.9752,
-      "averageSessionDuration": 59.3224
+      "activeUsers": 221.0,
+      "newUsers": 216.0,
+      "sessions": 249.0,
+      "screenPageViews": 1474.0,
+      "engagementRate": 0.9759,
+      "averageSessionDuration": 60.7738
     }
   },
   "trend": [
@@ -439,23 +439,23 @@
       "date": "20261227",
       "users": 9.0,
       "sessions": 9.0
+    },
+    {
+      "date": "20261228",
+      "users": 15.0,
+      "sessions": 15.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 211.0,
-      "activeUsers": 207.0
+      "sessions": 214.0,
+      "activeUsers": 210.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
       "sessions": 9.0,
       "activeUsers": 6.0
-    },
-    {
-      "sessionDefaultChannelGroup": "Referral",
-      "sessions": 8.0,
-      "activeUsers": 5.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
@@ -468,6 +468,11 @@
       "activeUsers": 4.0
     },
     {
+      "sessionDefaultChannelGroup": "Referral",
+      "sessions": 5.0,
+      "activeUsers": 4.0
+    },
+    {
       "sessionDefaultChannelGroup": "Unassigned",
       "sessions": 1.0,
       "activeUsers": 1.0
@@ -477,32 +482,32 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 209.0,
-      "activeUsers": 129.0
+      "screenPageViews": 159.0,
+      "activeUsers": 123.0
     },
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
-      "screenPageViews": 28.0,
-      "activeUsers": 25.0
-    },
-    {
-      "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
-      "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
-      "screenPageViews": 26.0,
-      "activeUsers": 11.0
-    },
-    {
-      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
-      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 15.0,
-      "activeUsers": 8.0
+      "screenPageViews": 41.0,
+      "activeUsers": 38.0
     },
     {
       "pagePath": "/projektowanie-stron-wordpress-nowoczesne-strony-www/",
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
-      "screenPageViews": 15.0,
+      "screenPageViews": 16.0,
       "activeUsers": 10.0
+    },
+    {
+      "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
+      "pageTitle": "Kontakt: bezpłatna wycena strony w 24 h | DirectWebs",
+      "screenPageViews": 16.0,
+      "activeUsers": 10.0
+    },
+    {
+      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
+      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
+      "screenPageViews": 10.0,
+      "activeUsers": 7.0
     },
     {
       "pagePath": "/o-mnie-strony-internetowe-klodzko/",
@@ -511,15 +516,9 @@
       "activeUsers": 8.0
     },
     {
-      "pagePath": "/pozycjonowanie-seo/",
-      "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
-      "screenPageViews": 8.0,
-      "activeUsers": 3.0
-    },
-    {
       "pagePath": "/oferta/",
       "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
-      "screenPageViews": 6.0,
+      "screenPageViews": 7.0,
       "activeUsers": 4.0
     },
     {
@@ -527,30 +526,6 @@
       "pageTitle": "Redesign strony internetowej: nowa odsłona Fort Run",
       "screenPageViews": 6.0,
       "activeUsers": 2.0
-    },
-    {
-      "pagePath": "/google-analytics-4-wordpress/",
-      "pageTitle": "Google analytics 4 wordpress: prosty poradnik (2026) - DirectWebs",
-      "screenPageViews": 5.0,
-      "activeUsers": 1.0
-    },
-    {
-      "pagePath": "/sklep-internetowy-platnosci-online/",
-      "pageTitle": "Sklep internetowy płatności online: BLIK, PayU, P24",
-      "screenPageViews": 5.0,
-      "activeUsers": 1.0
-    },
-    {
-      "pagePath": "/strona-internetowa-dla-autoryzowanego-dealera-yamaha-fun-power/",
-      "pageTitle": "Jak stworzyliśmy stronę dla Fun&Power - DirectWebs",
-      "screenPageViews": 5.0,
-      "activeUsers": 1.0
-    },
-    {
-      "pagePath": "/tworzenie-stron-internetowych-dla-firm/",
-      "pageTitle": "Tworzenie stron internetowych dla firm – DirectWebs",
-      "screenPageViews": 5.0,
-      "activeUsers": 1.0
     },
     {
       "pagePath": "/aplikacje-dedykowane/",
@@ -563,35 +538,65 @@
       "pageTitle": "Jak stworzyliśmy stronę dla Biznes w Social - DirectWebs",
       "screenPageViews": 3.0,
       "activeUsers": 3.0
+    },
+    {
+      "pagePath": "/pozycjonowanie-seo/",
+      "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
+      "screenPageViews": 3.0,
+      "activeUsers": 2.0
+    },
+    {
+      "pagePath": "/projektowanie-stron-internetowych-dla-firm/",
+      "pageTitle": "Projektowanie stron internetowych dla firm – DirectWebs",
+      "screenPageViews": 3.0,
+      "activeUsers": 3.0
+    },
+    {
+      "pagePath": "/ai-w-photoshopie-prompty-generative-fill-retusz/",
+      "pageTitle": "AI w Photoshopie: prompty, generative fill, szybki retusz",
+      "screenPageViews": 2.0,
+      "activeUsers": 2.0
+    },
+    {
+      "pagePath": "/cennik-tworzenia-stron-internetowych/",
+      "pageTitle": "Cennik tworzenia stron internetowych: kompletny 2026 - DirectWebs",
+      "screenPageViews": 2.0,
+      "activeUsers": 2.0
+    },
+    {
+      "pagePath": "/jak-stworzylismy-strone-dla-bolko-concept/",
+      "pageTitle": "Jak stworzyliśmy stronę dla Bolko Concept - DirectWebs",
+      "screenPageViews": 2.0,
+      "activeUsers": 2.0
     }
   ],
   "cities": [
     {
       "city": "Beijing",
-      "activeUsers": 31.0
+      "activeUsers": 30.0
     },
     {
       "city": "Singapore",
-      "activeUsers": 16.0
+      "activeUsers": 17.0
     },
     {
       "city": "Weihai",
       "activeUsers": 12.0
     },
     {
-      "city": "Warsaw",
-      "activeUsers": 10.0
-    },
-    {
       "city": "Puteaux",
-      "activeUsers": 7.0
+      "activeUsers": 8.0
     },
     {
-      "city": "Wroclaw",
-      "activeUsers": 6.0
+      "city": "Warsaw",
+      "activeUsers": 8.0
     },
     {
       "city": "Waukesha",
+      "activeUsers": 6.0
+    },
+    {
+      "city": "Wroclaw",
       "activeUsers": 5.0
     },
     {
@@ -599,8 +604,8 @@
       "activeUsers": 4.0
     },
     {
-      "city": "Ashburn",
-      "activeUsers": 3.0
+      "city": "Tallahassee",
+      "activeUsers": 4.0
     }
   ]
 }
