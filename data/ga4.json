@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-30 12:08",
+  "updated": "2026-12-31 12:37",
   "property_id": "511078398",
   "summary": {
     "biezace": {
-      "activeUsers": 232.0,
-      "newUsers": 229.0,
-      "sessions": 247.0,
-      "screenPageViews": 310.0,
-      "engagementRate": 0.2794,
-      "averageSessionDuration": 73.1347
+      "activeUsers": 228.0,
+      "newUsers": 225.0,
+      "sessions": 241.0,
+      "screenPageViews": 301.0,
+      "engagementRate": 0.278,
+      "averageSessionDuration": 68.2717
     },
     "poprzednie": {
-      "activeUsers": 220.0,
-      "newUsers": 214.0,
-      "sessions": 246.0,
-      "screenPageViews": 1438.0,
-      "engagementRate": 0.9675,
-      "averageSessionDuration": 61.6182
+      "activeUsers": 222.0,
+      "newUsers": 216.0,
+      "sessions": 249.0,
+      "screenPageViews": 1335.0,
+      "engagementRate": 0.9357,
+      "averageSessionDuration": 62.6782
     }
   },
   "trend": [
-    {
-      "date": "20261001",
-      "users": 1.0,
-      "sessions": 1.0
-    },
     {
       "date": "20261005",
       "users": 2.0,
@@ -444,13 +439,18 @@
       "date": "20261229",
       "users": 14.0,
       "sessions": 18.0
+    },
+    {
+      "date": "20261230",
+      "users": 8.0,
+      "sessions": 8.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 217.0,
-      "activeUsers": 209.0
+      "sessions": 211.0,
+      "activeUsers": 205.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -477,20 +477,14 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 128.0,
-      "activeUsers": 115.0
+      "screenPageViews": 118.0,
+      "activeUsers": 109.0
     },
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
-      "screenPageViews": 67.0,
-      "activeUsers": 52.0
-    },
-    {
-      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
-      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
-      "screenPageViews": 11.0,
-      "activeUsers": 7.0
+      "screenPageViews": 73.0,
+      "activeUsers": 58.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
@@ -499,8 +493,8 @@
       "activeUsers": 9.0
     },
     {
-      "pagePath": "/oferta/",
-      "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
+      "pagePath": "/portfolio-projektow-i-stron-internetowych/",
+      "pageTitle": "Portfolio: 28 stron internetowych i projektów | DirectWebs",
       "screenPageViews": 10.0,
       "activeUsers": 6.0
     },
@@ -509,6 +503,12 @@
       "pageTitle": "Nowoczesne strony WWW dla firm od 1000 zł | DirectWebs",
       "screenPageViews": 10.0,
       "activeUsers": 8.0
+    },
+    {
+      "pagePath": "/oferta/",
+      "pageTitle": "Oferta stron internetowych od 1500 zł, SEO i aplikacje",
+      "screenPageViews": 9.0,
+      "activeUsers": 5.0
     },
     {
       "pagePath": "/o-mnie-strony-internetowe-klodzko/",
@@ -527,12 +527,6 @@
       "pageTitle": "Jak stworzyliśmy stronę dla Biznes w Social - DirectWebs",
       "screenPageViews": 3.0,
       "activeUsers": 3.0
-    },
-    {
-      "pagePath": "/pozycjonowanie-seo/",
-      "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
-      "screenPageViews": 3.0,
-      "activeUsers": 2.0
     },
     {
       "pagePath": "/projektowanie-stron-internetowych-dla-firm/",
@@ -563,6 +557,12 @@
       "pageTitle": "Strony internetowe Kłodzko: poradnik dla firm 2026",
       "screenPageViews": 2.0,
       "activeUsers": 2.0
+    },
+    {
+      "pagePath": "/pozycjonowanie-seo/",
+      "pageTitle": "Pozycjonowanie stron w Google i AI | DirectWebs",
+      "screenPageViews": 2.0,
+      "activeUsers": 2.0
     }
   ],
   "cities": [
@@ -572,15 +572,15 @@
     },
     {
       "city": "Singapore",
-      "activeUsers": 16.0
+      "activeUsers": 18.0
+    },
+    {
+      "city": "Puteaux",
+      "activeUsers": 12.0
     },
     {
       "city": "Weihai",
       "activeUsers": 12.0
-    },
-    {
-      "city": "Puteaux",
-      "activeUsers": 11.0
     },
     {
       "city": "Warsaw",
