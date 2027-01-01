@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-31 12:37",
+  "updated": "2027-01-01 13:04",
   "property_id": "511078398",
   "summary": {
-    "biezace": {
-      "activeUsers": 228.0,
-      "newUsers": 225.0,
-      "sessions": 241.0,
-      "screenPageViews": 301.0,
-      "engagementRate": 0.278,
-      "averageSessionDuration": 68.2717
-    },
     "poprzednie": {
-      "activeUsers": 222.0,
-      "newUsers": 216.0,
-      "sessions": 249.0,
-      "screenPageViews": 1335.0,
-      "engagementRate": 0.9357,
-      "averageSessionDuration": 62.6782
+      "activeUsers": 225.0,
+      "newUsers": 219.0,
+      "sessions": 252.0,
+      "screenPageViews": 1322.0,
+      "engagementRate": 0.9167,
+      "averageSessionDuration": 66.4945
+    },
+    "biezace": {
+      "activeUsers": 223.0,
+      "newUsers": 220.0,
+      "sessions": 236.0,
+      "screenPageViews": 296.0,
+      "engagementRate": 0.2797,
+      "averageSessionDuration": 64.832
     }
   },
   "trend": [
@@ -444,13 +444,18 @@
       "date": "20261230",
       "users": 8.0,
       "sessions": 8.0
+    },
+    {
+      "date": "20261231",
+      "users": 2.0,
+      "sessions": 2.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 211.0,
-      "activeUsers": 205.0
+      "sessions": 207.0,
+      "activeUsers": 201.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
@@ -459,8 +464,8 @@
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
-      "sessions": 9.0,
-      "activeUsers": 9.0
+      "sessions": 8.0,
+      "activeUsers": 8.0
     },
     {
       "sessionDefaultChannelGroup": "AI Assistant",
@@ -477,14 +482,14 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 118.0,
-      "activeUsers": 109.0
+      "screenPageViews": 112.0,
+      "activeUsers": 103.0
     },
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
-      "screenPageViews": 73.0,
-      "activeUsers": 58.0
+      "screenPageViews": 74.0,
+      "activeUsers": 59.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
@@ -523,14 +528,14 @@
       "activeUsers": 4.0
     },
     {
-      "pagePath": "/jak-stworzylismy-strone-dla-biznes-w-social/",
-      "pageTitle": "Jak stworzyliśmy stronę dla Biznes w Social - DirectWebs",
-      "screenPageViews": 3.0,
-      "activeUsers": 3.0
-    },
-    {
       "pagePath": "/projektowanie-stron-internetowych-dla-firm/",
       "pageTitle": "Projektowanie stron internetowych dla firm – DirectWebs",
+      "screenPageViews": 4.0,
+      "activeUsers": 4.0
+    },
+    {
+      "pagePath": "/jak-stworzylismy-strone-dla-biznes-w-social/",
+      "pageTitle": "Jak stworzyliśmy stronę dla Biznes w Social - DirectWebs",
       "screenPageViews": 3.0,
       "activeUsers": 3.0
     },
@@ -568,11 +573,11 @@
   "cities": [
     {
       "city": "Beijing",
-      "activeUsers": 28.0
+      "activeUsers": 29.0
     },
     {
       "city": "Singapore",
-      "activeUsers": 18.0
+      "activeUsers": 19.0
     },
     {
       "city": "Puteaux",
@@ -595,11 +600,11 @@
       "activeUsers": 5.0
     },
     {
-      "city": "Frankfurt am Main",
+      "city": "Poznan",
       "activeUsers": 4.0
     },
     {
-      "city": "Poznan",
+      "city": "Tallahassee",
       "activeUsers": 4.0
     }
   ]
