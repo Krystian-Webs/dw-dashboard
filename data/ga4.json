@@ -1,22 +1,22 @@
 {
-  "updated": "2027-01-01 13:04",
+  "updated": "2027-01-02 11:41",
   "property_id": "511078398",
   "summary": {
     "poprzednie": {
-      "activeUsers": 225.0,
-      "newUsers": 219.0,
-      "sessions": 252.0,
-      "screenPageViews": 1322.0,
-      "engagementRate": 0.9167,
-      "averageSessionDuration": 66.4945
+      "activeUsers": 234.0,
+      "newUsers": 228.0,
+      "sessions": 261.0,
+      "screenPageViews": 1328.0,
+      "engagementRate": 0.8927,
+      "averageSessionDuration": 66.6248
     },
     "biezace": {
-      "activeUsers": 223.0,
-      "newUsers": 220.0,
-      "sessions": 236.0,
-      "screenPageViews": 296.0,
-      "engagementRate": 0.2797,
-      "averageSessionDuration": 64.832
+      "activeUsers": 218.0,
+      "newUsers": 215.0,
+      "sessions": 231.0,
+      "screenPageViews": 290.0,
+      "engagementRate": 0.2727,
+      "averageSessionDuration": 63.6163
     }
   },
   "trend": [
@@ -449,18 +449,23 @@
       "date": "20261231",
       "users": 2.0,
       "sessions": 2.0
+    },
+    {
+      "date": "20270101",
+      "users": 5.0,
+      "sessions": 5.0
     }
   ],
   "channels": [
     {
       "sessionDefaultChannelGroup": "Direct",
-      "sessions": 207.0,
-      "activeUsers": 201.0
+      "sessions": 203.0,
+      "activeUsers": 197.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Search",
-      "sessions": 11.0,
-      "activeUsers": 7.0
+      "sessions": 10.0,
+      "activeUsers": 6.0
     },
     {
       "sessionDefaultChannelGroup": "Organic Social",
@@ -482,14 +487,14 @@
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe Kłodzko od 1500 zł | DirectWebs",
-      "screenPageViews": 112.0,
-      "activeUsers": 103.0
+      "screenPageViews": 102.0,
+      "activeUsers": 94.0
     },
     {
       "pagePath": "/",
       "pageTitle": "Strony internetowe dla firm, SEO i AI | DirectWebs",
-      "screenPageViews": 74.0,
-      "activeUsers": 59.0
+      "screenPageViews": 78.0,
+      "activeUsers": 63.0
     },
     {
       "pagePath": "/skontaktuj-sie-porozmawiajmy-o-twoim-projekcie/",
@@ -552,12 +557,6 @@
       "activeUsers": 2.0
     },
     {
-      "pagePath": "/jak-stworzylismy-strone-dla-bolko-concept/",
-      "pageTitle": "Jak stworzyliśmy stronę dla Bolko Concept - DirectWebs",
-      "screenPageViews": 2.0,
-      "activeUsers": 2.0
-    },
-    {
       "pagePath": "/poradnik-strony-internetowe-klodzko/",
       "pageTitle": "Strony internetowe Kłodzko: poradnik dla firm 2026",
       "screenPageViews": 2.0,
@@ -568,12 +567,18 @@
       "pageTitle": "Pozycjonowanie stron w Google i AI | DirectWebs",
       "screenPageViews": 2.0,
       "activeUsers": 2.0
+    },
+    {
+      "pagePath": "/pozycjonowanie-seo/",
+      "pageTitle": "Pozycjonowanie stron w Google i AI: wycena w 24 h",
+      "screenPageViews": 2.0,
+      "activeUsers": 1.0
     }
   ],
   "cities": [
     {
       "city": "Beijing",
-      "activeUsers": 29.0
+      "activeUsers": 30.0
     },
     {
       "city": "Singapore",
@@ -600,12 +605,12 @@
       "activeUsers": 5.0
     },
     {
-      "city": "Poznan",
+      "city": "Tallahassee",
       "activeUsers": 4.0
     },
     {
-      "city": "Tallahassee",
-      "activeUsers": 4.0
+      "city": "Ashburn",
+      "activeUsers": 3.0
     }
   ]
 }
